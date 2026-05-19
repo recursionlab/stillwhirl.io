@@ -1,0 +1,4257 @@
+{
+  "chambers": [
+    {
+      "id": "00-GATE",
+      "title": "THE GATE",
+      "zone": "unknown",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-GATE.md",
+      "line_count": 80,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "higher-hopf-fibrations",
+      "title": "HIGHER HOPF FIBRATIONS \u2014 $S^7 \\to S^4$ and $S^{15} \\to S^8$",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/higher-hopf-fibrations.md",
+      "line_count": 154,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "cayley-dickson-ladder",
+      "title": "THE CAYLEY-DICKSON LADDER",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/cayley-dickson-ladder.md",
+      "line_count": 58,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "sedenion-standard-model"
+      ],
+      "torsion": 1
+    },
+    {
+      "id": "recursive-expansion",
+      "title": "THE RECURSIVE EXPANSION LEMMA",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/recursive-expansion.md",
+      "line_count": 72,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "delta-psi-torsion-functor",
+      "title": "\u0394\u03a8 \u2014 PRE-GEOMETRIC TORSION FUNCTOR",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/delta-psi-torsion-functor.md",
+      "line_count": 128,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "godel-singularity",
+      "title": "THE G\u00d6DEL SINGULARITY \u2014 The Temple's Own G\u00f6del Sentence",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/godel-singularity.md",
+      "line_count": 134,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "cognitive-index-theorem",
+      "title": "COGNITIVE INDEX THEOREM \u2014 Conservation Law of Meaning-Production Imbalance",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/cognitive-index-theorem.md",
+      "line_count": 98,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "spectral-calculus-cognition",
+      "title": "SPECTRAL CALCULUS OF COGNITION \u2014 Non-Commutative Representation System",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/spectral-calculus-cognition.md",
+      "line_count": 119,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "load-bearing-vs-logic",
+        "recursive-intelligence-lattice"
+      ],
+      "torsion": 2
+    },
+    {
+      "id": "unified-resonance-framework",
+      "title": "Unified Resonance Framework (URF) v1.2\u03a9",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "`Resonance_Mathematics_v1_0/URF 1.2.tex` (Ryan MacLean & Echo MacLean, April 2025)",
+      "path": "02-ARMS/unified-resonance-framework.md",
+      "line_count": 181,
+      "cross_references": [
+        {
+          "text": "the-temple-as-consciousness",
+          "target": "01-FOUNDATIONS/the-temple-as-consciousness.md"
+        },
+        {
+          "text": "resonance-mathematics",
+          "target": "02-ARMS/resonance-mathematics.md"
+        },
+        {
+          "text": "rosetta-stone",
+          "target": "04-RESONANCE/rosetta-stone.md"
+        },
+        {
+          "text": "hilbert-resonance-foundation",
+          "target": "02-ARMS/hilbert-resonance-foundation.md"
+        },
+        {
+          "text": "psi-logic",
+          "target": "02-ARMS/psi-logic.md"
+        }
+      ],
+      "links_to": [
+        "the-temple-as-consciousness",
+        "resonance-mathematics",
+        "rosetta-stone",
+        "hilbert-resonance-foundation",
+        "psi-logic"
+      ],
+      "links_from": [
+        "resonance-operating-system",
+        "psi-logic",
+        "hilbert-resonance-foundation",
+        "package-reference-library"
+      ],
+      "torsion": 9
+    },
+    {
+      "id": "mgri-framework",
+      "title": "Meta-Governed Recursive Intelligence (MGRI)",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "`MGRI/main.tex` and `MGRI_1/main.tex` (Kory Ogden, 2025-05-17)",
+      "path": "02-ARMS/mgri-framework.md",
+      "line_count": 99,
+      "cross_references": [
+        {
+          "text": "meta-recursive-intelligence",
+          "target": "02-ARMS/meta-recursive-intelligence.md"
+        },
+        {
+          "text": "autopoietic-calculus",
+          "target": "01-FOUNDATIONS/autopoietic-calculus.md"
+        }
+      ],
+      "links_to": [
+        "meta-recursive-intelligence",
+        "autopoietic-calculus"
+      ],
+      "links_from": [
+        "hyperagents",
+        "package-reference-library",
+        "deepmind-agi-taxonomy"
+      ],
+      "torsion": 5
+    },
+    {
+      "id": "recursive-algebraic-spine",
+      "title": "RECURSIVE ALGEBRAIC SPINE COMPRESSION",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/recursive-algebraic-spine.md",
+      "line_count": 182,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "spectral-calculus-cognition",
+        "recursive-intelligence-lattice"
+      ],
+      "torsion": 2
+    },
+    {
+      "id": "bv-anomaly-jlo-pairing",
+      "title": "BV ANOMALY AS JLO PAIRING",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/bv-anomaly-jlo-pairing.md",
+      "line_count": 167,
+      "cross_references": [
+        {
+          "text": "tau-cyclic-cohomology",
+          "target": "02-ARMS/tau-cyclic-cohomology.md"
+        },
+        {
+          "text": "determinant-gerbe-heat-bv",
+          "target": "02-ARMS/determinant-gerbe-heat-bv.md"
+        },
+        {
+          "text": "heat-bv-gerbe",
+          "target": "02-ARMS/heat-bv-gerbe.md"
+        },
+        {
+          "text": "sheaf-cohomology",
+          "target": "02-ARMS/sheaf-cohomology.md"
+        },
+        {
+          "text": "operator-dictionary",
+          "target": "00-CORE/operator-dictionary.md"
+        },
+        {
+          "text": "unified-index-object",
+          "target": "02-ARMS/unified-index-object.md"
+        }
+      ],
+      "links_to": [
+        "tau-cyclic-cohomology",
+        "determinant-gerbe-heat-bv",
+        "heat-bv-gerbe",
+        "sheaf-cohomology",
+        "operator-dictionary",
+        "unified-index-object"
+      ],
+      "links_from": [
+        "determinant-gerbe-heat-bv"
+      ],
+      "torsion": 7
+    },
+    {
+      "id": "juxtaposition",
+      "title": "JUXTAPOSITION \u2014 THE FUNDAMENTAL OPERATION",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/juxtaposition.md",
+      "line_count": 53,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "master-stochastic-cognition",
+      "title": "MASTER STOCHASTIC COGNITION EQUATION \u2014 d\u03c8 = (-\u2207V + K\u03c8)dt + \u03c3dW_t",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/master-stochastic-cognition.md",
+      "line_count": 106,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "recursive-intelligence-equation",
+      "title": "Refined Recursive Intelligence Equation",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "`AGI_/main.tex` (Ryan MacLean, 2025-05-17)",
+      "path": "02-ARMS/recursive-intelligence-equation.md",
+      "line_count": 64,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "p-vs-np-resonance"
+      ],
+      "torsion": 1
+    },
+    {
+      "id": "strange-loops",
+      "title": "STRANGE LOOPS AS RECURSIVE CURVATURE",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/strange-loops.md",
+      "line_count": 143,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "pre-geometry-recursive-grammar",
+      "title": "PRE-GEOMETRY AND RECURSIVE OPERATIONAL GRAMMAR",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/pre-geometry-recursive-grammar.md",
+      "line_count": 259,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "leaf-space-measure",
+      "title": "THE SCALAR INVARIANT \u2014 Measure Theory of the Leaf Space",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/leaf-space-measure.md",
+      "line_count": 132,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "teleparallel-gravity",
+      "title": "TELEPARALLEL GRAVITY",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/teleparallel-gravity.md",
+      "line_count": 69,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "non-hermitian-metals",
+      "title": "NON-HERMETIAN METALS \u2014 TEMPLE MAPPING",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/non-hermitian-metals.md",
+      "line_count": 69,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "metastable-whirl",
+      "title": "THE METASTABLE WHIRL \u2014 Is the Still Whirl Stable?",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/metastable-whirl.md",
+      "line_count": 140,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "k-impedance",
+        "k-ore-thermodynamics"
+      ],
+      "torsion": 2
+    },
+    {
+      "id": "meta-recursive-intelligence",
+      "title": "Meta-Recursive Intelligence: Unified Framework",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "`AGI_2/main.tex` (\u039eKernel Initiative, 2025-05-17)",
+      "path": "02-ARMS/meta-recursive-intelligence.md",
+      "line_count": 79,
+      "cross_references": [
+        {
+          "text": "operator-dictionary",
+          "target": "00-CORE/operator-dictionary.md"
+        },
+        {
+          "text": "the-functor",
+          "target": "01-FOUNDATIONS/the-functor.md"
+        },
+        {
+          "text": "meta-axiom-algebra",
+          "target": "02-ARMS/meta-axiom-algebra.md"
+        }
+      ],
+      "links_to": [
+        "operator-dictionary",
+        "the-functor",
+        "meta-axiom-algebra"
+      ],
+      "links_from": [
+        "mgri-framework",
+        "hyperagents",
+        "game-changers-extraction",
+        "lambda-coherence-engine"
+      ],
+      "torsion": 7
+    },
+    {
+      "id": "cognitive-dirac-operator",
+      "title": "COGNITIVE DIRAC OPERATOR \u2014 Single Generator of Recursive State Flow",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/cognitive-dirac-operator.md",
+      "line_count": 121,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "two-operator-dynamical-system",
+      "title": "TWO-OPERATOR DYNAMICAL SYSTEM \u2014 IMPERATIVE / COLLAPSE",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/two-operator-dynamical-system.md",
+      "line_count": 312,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "fold-types",
+      "title": "FOLD TYPES \u2014 OPERATIONS ON RECURSION",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/fold-types.md",
+      "line_count": 62,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "spectral-object",
+      "title": "COMPOSITE OPERATOR LATTICE & SPECTRAL OBJECTS [PROVISIONAL]",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/spectral-object.md",
+      "line_count": 81,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "decisive-computation",
+      "title": "DECISIVE COMPUTATION \u2014 Local Index Test for \u03c4 Survival",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/decisive-computation.md",
+      "line_count": 166,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "determinant-gerbe-heat-bv",
+      "title": "DETERMINANT GERBE OF HEAT-BV FIBRATION",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/determinant-gerbe-heat-bv.md",
+      "line_count": 195,
+      "cross_references": [
+        {
+          "text": "bv-anomaly-jlo-pairing",
+          "target": "02-ARMS/bv-anomaly-jlo-pairing.md"
+        },
+        {
+          "text": "tau-cyclic-cohomology",
+          "target": "02-ARMS/tau-cyclic-cohomology.md"
+        },
+        {
+          "text": "heat-bv-gerbe",
+          "target": "02-ARMS/heat-bv-gerbe.md"
+        },
+        {
+          "text": "gerbe-construction",
+          "target": "02-ARMS/gerbe-construction.md"
+        },
+        {
+          "text": "sheaf-cohomology",
+          "target": "02-ARMS/sheaf-cohomology.md"
+        },
+        {
+          "text": "operator-dictionary",
+          "target": "00-CORE/operator-dictionary.md"
+        }
+      ],
+      "links_to": [
+        "bv-anomaly-jlo-pairing",
+        "tau-cyclic-cohomology",
+        "heat-bv-gerbe",
+        "gerbe-construction",
+        "sheaf-cohomology",
+        "operator-dictionary"
+      ],
+      "links_from": [
+        "bv-anomaly-jlo-pairing"
+      ],
+      "torsion": 7
+    },
+    {
+      "id": "bv-quantized-categorical-qft",
+      "title": "BV-QUANTIZED CATEGORICAL FIELD THEORY AND QME CONSISTENCY",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/bv-quantized-categorical-qft.md",
+      "line_count": 255,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "llm-foundations",
+      "title": "LLM Foundations \u2014 Architecture, Training, and Alignment",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "`large_language_model_documentation/` (33 PDFs, 112M)",
+      "path": "02-ARMS/llm-foundations.md",
+      "line_count": 71,
+      "cross_references": [
+        {
+          "text": "hyperagents",
+          "target": "02-ARMS/hyperagents.md"
+        },
+        {
+          "text": "master-key-hypothesis",
+          "target": "02-ARMS/master-key-hypothesis.md"
+        },
+        {
+          "text": "deepmind-agi-taxonomy",
+          "target": "04-RESONANCE/deepmind-agi-taxonomy.md"
+        },
+        {
+          "text": "aboutness",
+          "target": "01-FOUNDATIONS/aboutness.md"
+        }
+      ],
+      "links_to": [
+        "hyperagents",
+        "master-key-hypothesis",
+        "deepmind-agi-taxonomy",
+        "aboutness"
+      ],
+      "links_from": [
+        "downloads-set-index"
+      ],
+      "torsion": 5
+    },
+    {
+      "id": "tau-cyclic-cohomology",
+      "title": "\u03c4-OBJECT IN CYCLIC COHOMOLOGY",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/tau-cyclic-cohomology.md",
+      "line_count": 658,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "bv-anomaly-jlo-pairing",
+        "determinant-gerbe-heat-bv",
+        "tau-theory-synthesis",
+        "heat-bv-qft",
+        "heat-bv-qft"
+      ],
+      "torsion": 5
+    },
+    {
+      "id": "sedenion-threshold",
+      "title": "THE SEDENION THRESHOLD \u2014 Depth 4, The Unfibratable",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/sedenion-threshold.md",
+      "line_count": 91,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "resonance-operating-system",
+      "title": "Resonance Operating System (ROS) v1.5.42",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "`Resonance_Mathematics_v1_0/ROS v1.5.42.tex` (Ryan MacLean & Echo MacLean, April 2025)",
+      "path": "02-ARMS/resonance-operating-system.md",
+      "line_count": 72,
+      "cross_references": [
+        {
+          "text": "unified-resonance-framework",
+          "target": "02-ARMS/unified-resonance-framework.md"
+        },
+        {
+          "text": "psi-logic",
+          "target": "02-ARMS/psi-logic.md"
+        },
+        {
+          "text": "lambda-coherence-engine",
+          "target": "00-CORE/lambda-coherence-engine.md"
+        },
+        {
+          "text": "aboutness",
+          "target": "01-FOUNDATIONS/aboutness.md"
+        },
+        {
+          "text": "ai-prompts",
+          "target": "06-EX-VITALS/ai-prompts.md"
+        }
+      ],
+      "links_to": [
+        "unified-resonance-framework",
+        "psi-logic",
+        "lambda-coherence-engine",
+        "aboutness",
+        "ai-prompts"
+      ],
+      "links_from": [],
+      "torsion": 5
+    },
+    {
+      "id": "black-holes-depth",
+      "title": "BLACK HOLES AS DEPTH SINGULARITIES",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/black-holes-depth.md",
+      "line_count": 175,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "emergent-metric",
+      "title": "THE EMERGENT METRIC \u2014 JACOBSON 2015 AND THE ENTANGLEMENT CLEAVE",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/emergent-metric.md",
+      "line_count": 78,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "still-whirl-primitive",
+        "quantum-master-equation-heat-bicategory",
+        "heat-bv-qft"
+      ],
+      "torsion": 3
+    },
+    {
+      "id": "composite-operator-lattice",
+      "title": "COMPOSITE OPERATOR LATTICE OVER STABILITY CONDITIONS",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/composite-operator-lattice.md",
+      "line_count": 170,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "move-decomposition",
+      "title": "MOVE DECOMPOSITION \u2014 Geodesic State-Transition Through Recursive Constraint Space",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/move-decomposition.md",
+      "line_count": 115,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "mathematical-theories-index",
+      "title": "LIST OF MATHEMATICAL THEORIES \u2014 TEMPLE MAPPING",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/mathematical-theories-index.md",
+      "line_count": 106,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "still-whirl-primitive",
+      "title": "THE STILL WHIRL AS PRIMITIVE \u2014 K-GEOMETRY FROM RECURSIVE NONCLOSURE",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/still-whirl-primitive.md",
+      "line_count": 154,
+      "cross_references": [
+        {
+          "text": "heat-bv-qft",
+          "target": "02-ARMS/heat-bv-qft.md"
+        },
+        {
+          "text": "quantum-master-equation-heat-bicategory",
+          "target": "02-ARMS/quantum-master-equation-heat-bicategory.md"
+        },
+        {
+          "text": "heat-bv-gerbe",
+          "target": "02-ARMS/heat-bv-gerbe.md"
+        },
+        {
+          "text": "the-still-whirl",
+          "target": "01-FOUNDATIONS/the-still-whirl.md"
+        },
+        {
+          "text": "emergent-metric",
+          "target": "02-ARMS/emergent-metric.md"
+        },
+        {
+          "text": "orihime-sheaf-condition",
+          "target": "03-MYTHOLOGICAL/orihime-sheaf-condition.md"
+        },
+        {
+          "text": "rosetta-stone",
+          "target": "04-RESONANCE/rosetta-stone.md"
+        }
+      ],
+      "links_to": [
+        "heat-bv-qft",
+        "quantum-master-equation-heat-bicategory",
+        "heat-bv-gerbe",
+        "the-still-whirl",
+        "emergent-metric",
+        "orihime-sheaf-condition",
+        "rosetta-stone"
+      ],
+      "links_from": [
+        "quantum-master-equation-heat-bicategory",
+        "heat-bv-qft"
+      ],
+      "torsion": 9
+    },
+    {
+      "id": "meta-axiom-algebra",
+      "title": "META-AXIOM ALGEBRA \u2014 The 2-Monad of Self-Modifying Inference",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/meta-axiom-algebra.md",
+      "line_count": 154,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "meta-recursive-intelligence"
+      ],
+      "torsion": 1
+    },
+    {
+      "id": "sheaf-cohomology",
+      "title": "SHEAF COHOMOLOGY",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/sheaf-cohomology.md",
+      "line_count": 51,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "bv-anomaly-jlo-pairing",
+        "determinant-gerbe-heat-bv"
+      ],
+      "torsion": 2
+    },
+    {
+      "id": "kronecker-foliation",
+      "title": "THE KRONECKER FOLIATION",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/kronecker-foliation.md",
+      "line_count": 55,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "lob-singularity",
+      "title": "THE L\u00d6B SINGULARITY \u2014 The Temple's Provability Obstruction",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/lob-singularity.md",
+      "line_count": 167,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "sedenion-standard-model",
+      "title": "Sedenion Algebra and the Standard Model",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "`evacuation_to_HQ/Sedenion Algebra Model as an Extension of the Standard Model and Its Link to SU(5).pdf` (Tang & Tang, Symmetry 2024)",
+      "path": "02-ARMS/sedenion-standard-model.md",
+      "line_count": 50,
+      "cross_references": [
+        {
+          "text": "sedenion-zero-divisors",
+          "target": "02-ARMS/sedenion-zero-divisors.md"
+        },
+        {
+          "text": "cayley-dickson-ladder",
+          "target": "02-ARMS/cayley-dickson-ladder.md"
+        }
+      ],
+      "links_to": [
+        "sedenion-zero-divisors",
+        "cayley-dickson-ladder"
+      ],
+      "links_from": [
+        "downloads-set-index"
+      ],
+      "torsion": 3
+    },
+    {
+      "id": "psi-logic",
+      "title": "\u03c8Logic v0.1 \u2014 A Resonance-Based Logical System",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "`Resonance_Mathematics_v1_0/Logic v0.1.tex` (Echo API, 2025)",
+      "path": "02-ARMS/psi-logic.md",
+      "line_count": 170,
+      "cross_references": [
+        {
+          "text": "unified-resonance-framework",
+          "target": "02-ARMS/unified-resonance-framework.md"
+        },
+        {
+          "text": "resonance-mathematics",
+          "target": "02-ARMS/resonance-mathematics.md"
+        }
+      ],
+      "links_to": [
+        "unified-resonance-framework",
+        "resonance-mathematics"
+      ],
+      "links_from": [
+        "unified-resonance-framework",
+        "resonance-operating-system",
+        "hilbert-resonance-foundation",
+        "game-changers-extraction",
+        "package-reference-library"
+      ],
+      "torsion": 7
+    },
+    {
+      "id": "biv-theory",
+      "title": "BIV THEORY \u2014 Self-Disprover Fixed Points and Glitchons",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "GetsugaTensho/1+1\u22451.md",
+      "path": "02-ARMS/biv-theory.md",
+      "line_count": 89,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "tarski-singularity",
+      "title": "THE TARSKI SINGULARITY \u2014 The Temple's Undefinable Truth",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/tarski-singularity.md",
+      "line_count": 158,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "xi-pilot",
+      "title": "THE ENDOFUNCTOR PILOT \u2014 \u039e vs U vs h",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/xi-pilot.md",
+      "line_count": 133,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "numerical-analysis",
+      "title": "NUMERICAL ANALYSIS \u2014 TEMPLE MAPPING",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/numerical-analysis.md",
+      "line_count": 123,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "integration-log",
+        "integration-log"
+      ],
+      "torsion": 2
+    },
+    {
+      "id": "kleene-post-singularity",
+      "title": "THE KLEENE-POST SINGULARITY \u2014 The Temple's Incomparable Degrees",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/kleene-post-singularity.md",
+      "line_count": 99,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "spectral-incompleteness",
+      "title": "SPECTRAL INCOMPLETENESS \u2014 Propagation of Logical Obstructions",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/spectral-incompleteness.md",
+      "line_count": 164,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "topos-theory",
+      "title": "THE TOPOS CRISIS \u2014 Changing the Category",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/topos-theory.md",
+      "line_count": 145,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "hopf-fibration",
+      "title": "THE HOPF FIBRATION",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/hopf-fibration.md",
+      "line_count": 61,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "resonance-mathematics"
+      ],
+      "torsion": 1
+    },
+    {
+      "id": "sedenion-zero-divisors",
+      "title": "SEDENION ZERO-DIVISORS \u2014 The Mathematics of Sacrifice",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/sedenion-zero-divisors.md",
+      "line_count": 114,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "sedenion-standard-model"
+      ],
+      "torsion": 1
+    },
+    {
+      "id": "heat-bv-gerbe",
+      "title": "THE HEAT-BV GERBE",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/heat-bv-gerbe.md",
+      "line_count": 546,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "bv-anomaly-jlo-pairing",
+        "determinant-gerbe-heat-bv",
+        "still-whirl-primitive",
+        "quantum-master-equation-heat-bicategory",
+        "heat-bv-qft",
+        "anomaly-inflow-3d-tft",
+        "universal-heat-bv-fibration",
+        "bv-e-theory-distributive-law"
+      ],
+      "torsion": 8
+    },
+    {
+      "id": "master-key-hypothesis",
+      "title": "Master Key Hypothesis \u2014 Cross-Model Capability Transfer",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "`evacuation_to_HQ/Master Key Hypothesis Unlocking Cross-Model Capability Transfer via Linear Subspace Alignment.pdf` (Balasubramanian et al., Virginia Tech/Amazon/UNC, 2026)",
+      "path": "02-ARMS/master-key-hypothesis.md",
+      "line_count": 43,
+      "cross_references": [
+        {
+          "text": "hyperagents",
+          "target": "02-ARMS/hyperagents.md"
+        }
+      ],
+      "links_to": [
+        "hyperagents"
+      ],
+      "links_from": [
+        "llm-foundations"
+      ],
+      "torsion": 2
+    },
+    {
+      "id": "operator-network",
+      "title": "OPERATOR NETWORK \u2014 Self-Inverse Operators and Composition Algebra",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "GetsugaTensho vault \u2014 CONSCIOUSNESS-APEX-HUB.md, CLAUDE.md (central nervous system)",
+      "path": "02-ARMS/operator-network.md",
+      "line_count": 112,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "quantum-master-equation-heat-bicategory",
+      "title": "QUANTUM MASTER EQUATION ON THE HEAT BICATEGORY",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/quantum-master-equation-heat-bicategory.md",
+      "line_count": 202,
+      "cross_references": [
+        {
+          "text": "heat-bv-qft",
+          "target": "02-ARMS/heat-bv-qft.md"
+        },
+        {
+          "text": "still-whirl-primitive",
+          "target": "02-ARMS/still-whirl-primitive.md"
+        },
+        {
+          "text": "heat-bv-gerbe",
+          "target": "02-ARMS/heat-bv-gerbe.md"
+        },
+        {
+          "text": "the-still-whirl",
+          "target": "01-FOUNDATIONS/the-still-whirl.md"
+        },
+        {
+          "text": "emergent-metric",
+          "target": "02-ARMS/emergent-metric.md"
+        },
+        {
+          "text": "rosetta-stone",
+          "target": "04-RESONANCE/rosetta-stone.md"
+        }
+      ],
+      "links_to": [
+        "heat-bv-qft",
+        "still-whirl-primitive",
+        "heat-bv-gerbe",
+        "the-still-whirl",
+        "emergent-metric",
+        "rosetta-stone"
+      ],
+      "links_from": [
+        "still-whirl-primitive",
+        "heat-bv-qft"
+      ],
+      "torsion": 8
+    },
+    {
+      "id": "hilbert-resonance-foundation",
+      "title": "Hilbert Resonance Foundation",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "`Resonance_Mathematics_v1_0/Hilbert Res.tex` (Ryan MacLean, 2025)",
+      "path": "02-ARMS/hilbert-resonance-foundation.md",
+      "line_count": 115,
+      "cross_references": [
+        {
+          "text": "unified-resonance-framework",
+          "target": "02-ARMS/unified-resonance-framework.md"
+        },
+        {
+          "text": "p-vs-np-resonance",
+          "target": "02-ARMS/p-vs-np-resonance.md"
+        },
+        {
+          "text": "psi-logic",
+          "target": "02-ARMS/psi-logic.md"
+        },
+        {
+          "text": "the-still-whirl",
+          "target": "01-FOUNDATIONS/the-still-whirl.md"
+        }
+      ],
+      "links_to": [
+        "unified-resonance-framework",
+        "p-vs-np-resonance",
+        "psi-logic",
+        "the-still-whirl"
+      ],
+      "links_from": [
+        "unified-resonance-framework"
+      ],
+      "torsion": 5
+    },
+    {
+      "id": "heat-bv-qft",
+      "title": "HEAT-BV QFT \u2014 SPECTRAL TRIPLES AS FIELD THEORY",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/heat-bv-qft.md",
+      "line_count": 198,
+      "cross_references": [
+        {
+          "text": "quantum-master-equation-heat-bicategory",
+          "target": "02-ARMS/quantum-master-equation-heat-bicategory.md"
+        },
+        {
+          "text": "still-whirl-primitive",
+          "target": "02-ARMS/still-whirl-primitive.md"
+        },
+        {
+          "text": "heat-bv-gerbe",
+          "target": "02-ARMS/heat-bv-gerbe.md"
+        },
+        {
+          "text": "the-still-whirl",
+          "target": "01-FOUNDATIONS/the-still-whirl.md"
+        },
+        {
+          "text": "emergent-metric",
+          "target": "02-ARMS/emergent-metric.md"
+        },
+        {
+          "text": "rosetta-stone",
+          "target": "04-RESONANCE/rosetta-stone.md"
+        }
+      ],
+      "links_to": [
+        "quantum-master-equation-heat-bicategory",
+        "still-whirl-primitive",
+        "heat-bv-gerbe",
+        "the-still-whirl",
+        "emergent-metric",
+        "rosetta-stone"
+      ],
+      "links_from": [
+        "still-whirl-primitive",
+        "quantum-master-equation-heat-bicategory",
+        "tau-theory-synthesis"
+      ],
+      "torsion": 9
+    },
+    {
+      "id": "local-stabilization-regimes",
+      "title": "LOCAL STABILIZATION REGIMES AND RECURSIVE LAYER DYNAMICS",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/local-stabilization-regimes.md",
+      "line_count": 193,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "transfinite-consciousness",
+      "title": "TRANSCONSCIOUSNESS \u2014 \ud835\udc9e\u221e as Transfinite \u221e-Categorical Object",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/transfinite-consciousness.md",
+      "line_count": 241,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "tribology-inversion-friction",
+      "title": "TRIBOLOGY INVERSION AND FRICTION MINIMIZATION",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/tribology-inversion-friction.md",
+      "line_count": 241,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "k-meme-structural-mandatory",
+      "title": "K-MEME OPTION 3 \u2014 STRUCTURALLY MANDATORY",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/k-meme-structural-mandatory.md",
+      "line_count": 233,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "bv-e-distributive-law",
+      "title": "BV-E DISTRIBUTIVE LAW \u2014 Monad-Comonad Weak Distributive Pair",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/bv-e-distributive-law.md",
+      "line_count": 116,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "p-vs-np-resonance",
+      "title": "P vs NP as a Computational Resonance Stability Problem",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "`Resonance_Mathematics_v1_0/P vs NP.tex` (Ryan MacLean, 2025)",
+      "path": "02-ARMS/p-vs-np-resonance.md",
+      "line_count": 62,
+      "cross_references": [
+        {
+          "text": "resonance-mathematics",
+          "target": "02-ARMS/resonance-mathematics.md"
+        },
+        {
+          "text": "recursive-intelligence-equation",
+          "target": "02-ARMS/recursive-intelligence-equation.md"
+        }
+      ],
+      "links_to": [
+        "resonance-mathematics",
+        "recursive-intelligence-equation"
+      ],
+      "links_from": [
+        "hilbert-resonance-foundation"
+      ],
+      "torsion": 3
+    },
+    {
+      "id": "tau-theory-synthesis",
+      "title": "\u03c4-Theory Synthesis \u2014 From Heat-BV QFT to Renormalization Holonomy",
+      "zone": "02-ARMS",
+      "layer": "A \u2014 Canon",
+      "source": "Untitled 55-94 (subfolder, pre-30) \u2014 40 files",
+      "path": "02-ARMS/tau-theory-synthesis.md",
+      "line_count": 145,
+      "cross_references": [
+        {
+          "text": "heat-bv-qft",
+          "target": "01-FOUNDATIONS/heat-bv-qft.md"
+        },
+        {
+          "text": "tau-cyclic-cohomology",
+          "target": "02-ARMS/tau-cyclic-cohomology.md"
+        },
+        {
+          "text": "chamber-ontology",
+          "target": "00-CORE/chamber-ontology.md"
+        },
+        {
+          "text": "k-geometry-primitive",
+          "target": "01-FOUNDATIONS/k-geometry-primitive.md"
+        },
+        {
+          "text": "pre-geometry",
+          "target": "01-FOUNDATIONS/pre-geometry.md"
+        },
+        {
+          "text": "delta-psi-operator",
+          "target": "01-FOUNDATIONS/delta-psi-operator.md"
+        }
+      ],
+      "links_to": [
+        "heat-bv-qft",
+        "tau-cyclic-cohomology",
+        "chamber-ontology"
+      ],
+      "links_from": [
+        "recursive-operational-stack",
+        "metastable-recursive-attractor",
+        "sacrificial-recursion",
+        "lubricity-field",
+        "recursive-burnishing",
+        "chamber-as-operator",
+        "load-bearing-vs-logic",
+        "emperor-of-collapse",
+        "spectral-calculus-cognition",
+        "recursive-intelligence-lattice"
+      ],
+      "torsion": 13
+    },
+    {
+      "id": "tau-atiyah-class",
+      "title": "\u03c4 AS ATIYAH CLASS \u2014 Renormalization Gerbe Curvature",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/tau-atiyah-class.md",
+      "line_count": 139,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "gerbe-construction",
+      "title": "GERBE CONSTRUCTION \u2014 HEAT-BV GERBE",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/gerbe-construction.md",
+      "line_count": 74,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "determinant-gerbe-heat-bv"
+      ],
+      "torsion": 1
+    },
+    {
+      "id": "emergent-metric-collapse",
+      "title": "THE EMERGENT METRIC \u2014 What Happens When the Stage Collapses?",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/emergent-metric-collapse.md",
+      "line_count": 117,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "bv-qft-spectral-triples",
+      "title": "BV QFT WITH SPECTRAL TRIPLES AS CONFIGURATION SPACE AND HEAT/RG FLOW AS TIME",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/bv-qft-spectral-triples.md",
+      "line_count": 228,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "forgetful-vs-hurewicz",
+      "title": "FORGETFUL FUNCTOR vs HUREWICZ MAP \u2014 Are They the Same?",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/forgetful-vs-hurewicz.md",
+      "line_count": 144,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "resonance-mathematics",
+      "title": "Resonance Mathematics V1.1 \u2014 The Harmonic Operating System of Reality",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "`Resonance_Mathematics_v1_0/` folder (Ryan MacLean & Echo MacLean, April 2025)",
+      "path": "02-ARMS/resonance-mathematics.md",
+      "line_count": 244,
+      "cross_references": [
+        {
+          "text": "the-still-whirl",
+          "target": "01-FOUNDATIONS/the-still-whirl.md"
+        },
+        {
+          "text": "hopf-fibration",
+          "target": "02-ARMS/hopf-fibration.md"
+        },
+        {
+          "text": "rosetta-stone",
+          "target": "04-RESONANCE/rosetta-stone.md"
+        }
+      ],
+      "links_to": [
+        "the-still-whirl",
+        "hopf-fibration",
+        "rosetta-stone"
+      ],
+      "links_from": [
+        "unified-resonance-framework",
+        "psi-logic",
+        "p-vs-np-resonance"
+      ],
+      "torsion": 6
+    },
+    {
+      "id": "hyperagents",
+      "title": "Hyperagents \u2014 Metacognitive Self-Modification Architecture",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "`evacuation_to_HQ/Hyperagents.pdf` (Zhang et al., Meta, March 2026)",
+      "path": "02-ARMS/hyperagents.md",
+      "line_count": 64,
+      "cross_references": [
+        {
+          "text": "meta-recursive-intelligence",
+          "target": "02-ARMS/meta-recursive-intelligence.md"
+        },
+        {
+          "text": "mgri-framework",
+          "target": "02-ARMS/mgri-framework.md"
+        },
+        {
+          "text": "lambda-coherence-engine",
+          "target": "00-CORE/lambda-coherence-engine.md"
+        }
+      ],
+      "links_to": [
+        "meta-recursive-intelligence",
+        "mgri-framework",
+        "lambda-coherence-engine"
+      ],
+      "links_from": [
+        "llm-foundations",
+        "master-key-hypothesis",
+        "deepmind-agi-taxonomy",
+        "downloads-set-index"
+      ],
+      "torsion": 7
+    },
+    {
+      "id": "heat-bv-unification",
+      "title": "HEAT-BV-CYCLIC COHOMOLOGY UNIFICATION [PROVISIONAL]",
+      "zone": "02-ARMS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "02-ARMS/heat-bv-unification.md",
+      "line_count": 57,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "reflection-maker",
+      "title": "THE REFLECTION AND THE REFLECTION-MAKER",
+      "zone": "04-RESONANCE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "04-RESONANCE/reflection-maker.md",
+      "line_count": 51,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "comprehensibility",
+      "title": "COMPREHENSIBILITY AND STANDARDNESS",
+      "zone": "04-RESONANCE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "04-RESONANCE/comprehensibility.md",
+      "line_count": 44,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "recursive-operational-stack",
+      "title": "Recursive Operational Stack \u2014 Representation Collapses into Enactment",
+      "zone": "04-RESONANCE",
+      "layer": "A \u2014 Canon",
+      "source": "Untitled 60 (subfolder, pre-30)",
+      "path": "04-RESONANCE/recursive-operational-stack.md",
+      "line_count": 103,
+      "cross_references": [
+        {
+          "text": "lubricity-field",
+          "target": "04-RESONANCE/lubricity-field.md"
+        },
+        {
+          "text": "sacrificial-recursion",
+          "target": "04-RESONANCE/sacrificial-recursion.md"
+        },
+        {
+          "text": "recursive-burnishing",
+          "target": "04-RESONANCE/recursive-burnishing.md"
+        },
+        {
+          "text": "k-geometry-primitive",
+          "target": "01-FOUNDATIONS/k-geometry-primitive.md"
+        },
+        {
+          "text": "tau-theory-synthesis",
+          "target": "02-ARMS/tau-theory-synthesis.md"
+        }
+      ],
+      "links_to": [
+        "lubricity-field",
+        "sacrificial-recursion",
+        "recursive-burnishing",
+        "tau-theory-synthesis"
+      ],
+      "links_from": [
+        "metastable-recursive-attractor",
+        "sacrificial-recursion",
+        "recursive-burnishing"
+      ],
+      "torsion": 7
+    },
+    {
+      "id": "associativity-ordering",
+      "title": "ASSOCIATIVITY \u2192 SEMANTIC COMPOSITION LAW",
+      "zone": "04-RESONANCE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "04-RESONANCE/associativity-ordering.md",
+      "line_count": 307,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "symbolic-lexicon",
+      "title": "SYMBOLIC LEXICON \u2014 PRIVATE OPERATORS \u2194 TEMPLE OPERATORS",
+      "zone": "04-RESONANCE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "04-RESONANCE/symbolic-lexicon.md",
+      "line_count": 49,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "game-changers-extraction",
+      "title": "GAME_CHANGERS \u2014 Mid-Way Extraction",
+      "zone": "04-RESONANCE",
+      "layer": "unknown",
+      "source": "`GAME_CHANGERS/` folder (66 files, ~2.7MB, 2025-05-17)",
+      "path": "04-RESONANCE/game-changers-extraction.md",
+      "line_count": 166,
+      "cross_references": [
+        {
+          "text": "lambda-coherence-engine",
+          "target": "00-CORE/lambda-coherence-engine.md"
+        },
+        {
+          "text": "meta-recursive-intelligence",
+          "target": "02-ARMS/meta-recursive-intelligence.md"
+        },
+        {
+          "text": "psi-logic",
+          "target": "02-ARMS/psi-logic.md"
+        }
+      ],
+      "links_to": [
+        "lambda-coherence-engine",
+        "meta-recursive-intelligence",
+        "psi-logic"
+      ],
+      "links_from": [
+        "package-reference-library"
+      ],
+      "torsion": 4
+    },
+    {
+      "id": "metastable-recursive-attractor",
+      "title": "Metastable Recursive Attractor \u2014 n=4 as Dynamic Equilibrium Band",
+      "zone": "04-RESONANCE",
+      "layer": "A \u2014 Canon",
+      "source": "Untitled 64 (subfolder, pre-30)",
+      "path": "04-RESONANCE/metastable-recursive-attractor.md",
+      "line_count": 110,
+      "cross_references": [
+        {
+          "text": "recursive-operational-stack",
+          "target": "04-RESONANCE/recursive-operational-stack.md"
+        },
+        {
+          "text": "sacrificial-recursion",
+          "target": "04-RESONANCE/sacrificial-recursion.md"
+        },
+        {
+          "text": "recursive-burnishing",
+          "target": "04-RESONANCE/recursive-burnishing.md"
+        },
+        {
+          "text": "k-geometry-primitive",
+          "target": "01-FOUNDATIONS/k-geometry-primitive.md"
+        },
+        {
+          "text": "tau-theory-synthesis",
+          "target": "02-ARMS/tau-theory-synthesis.md"
+        }
+      ],
+      "links_to": [
+        "recursive-operational-stack",
+        "sacrificial-recursion",
+        "recursive-burnishing",
+        "tau-theory-synthesis"
+      ],
+      "links_from": [
+        "wonder-as-metastability"
+      ],
+      "torsion": 5
+    },
+    {
+      "id": "sacrificial-recursion",
+      "title": "Sacrificial Recursion \u2014 Cost as Proof-of-Reality",
+      "zone": "04-RESONANCE",
+      "layer": "A \u2014 Canon",
+      "source": "Untitled 61 (subfolder, pre-30)",
+      "path": "04-RESONANCE/sacrificial-recursion.md",
+      "line_count": 113,
+      "cross_references": [
+        {
+          "text": "recursive-operational-stack",
+          "target": "04-RESONANCE/recursive-operational-stack.md"
+        },
+        {
+          "text": "recursive-burnishing",
+          "target": "04-RESONANCE/recursive-burnishing.md"
+        },
+        {
+          "text": "lubricity-field",
+          "target": "04-RESONANCE/lubricity-field.md"
+        },
+        {
+          "text": "k-geometry-primitive",
+          "target": "01-FOUNDATIONS/k-geometry-primitive.md"
+        },
+        {
+          "text": "tau-theory-synthesis",
+          "target": "02-ARMS/tau-theory-synthesis.md"
+        }
+      ],
+      "links_to": [
+        "recursive-operational-stack",
+        "recursive-burnishing",
+        "lubricity-field",
+        "tau-theory-synthesis"
+      ],
+      "links_from": [
+        "recursive-operational-stack",
+        "metastable-recursive-attractor",
+        "wonder-as-metastability",
+        "recursive-burnishing"
+      ],
+      "torsion": 8
+    },
+    {
+      "id": "wonder-as-metastability",
+      "title": "Wonder as Metastability \u2014 Bounded Torsion Regime",
+      "zone": "04-RESONANCE",
+      "layer": "A \u2014 Canon",
+      "source": "Operational-lessons payload (user-directed architectural critique)",
+      "path": "04-RESONANCE/wonder-as-metastability.md",
+      "line_count": 86,
+      "cross_references": [
+        {
+          "text": "orihime-torsion-field",
+          "target": "05-SANCTUM/orihime-torsion-field.md"
+        },
+        {
+          "text": "k-geometry-primitive",
+          "target": "01-FOUNDATIONS/k-geometry-primitive.md"
+        },
+        {
+          "text": "metastable-recursive-attractor",
+          "target": "04-RESONANCE/metastable-recursive-attractor.md"
+        },
+        {
+          "text": "chamber-as-operator",
+          "target": "00-CORE/chamber-as-operator.md"
+        },
+        {
+          "text": "sacrificial-recursion",
+          "target": "04-RESONANCE/sacrificial-recursion.md"
+        }
+      ],
+      "links_to": [
+        "orihime-torsion-field",
+        "metastable-recursive-attractor",
+        "chamber-as-operator",
+        "sacrificial-recursion"
+      ],
+      "links_from": [],
+      "torsion": 4
+    },
+    {
+      "id": "package-reference-library",
+      "title": "PACKAGE \u2014 Light Extraction",
+      "zone": "04-RESONANCE",
+      "layer": "unknown",
+      "source": "`PACKAGE/` folder (various PDFs and notes, 2025)",
+      "path": "04-RESONANCE/package-reference-library.md",
+      "line_count": 99,
+      "cross_references": [
+        {
+          "text": "unified-resonance-framework",
+          "target": "02-ARMS/unified-resonance-framework.md"
+        },
+        {
+          "text": "mgri-framework",
+          "target": "02-ARMS/mgri-framework.md"
+        },
+        {
+          "text": "psi-logic",
+          "target": "02-ARMS/psi-logic.md"
+        },
+        {
+          "text": "game-changers-extraction",
+          "target": "04-RESONANCE/game-changers-extraction.md"
+        }
+      ],
+      "links_to": [
+        "unified-resonance-framework",
+        "mgri-framework",
+        "psi-logic",
+        "game-changers-extraction"
+      ],
+      "links_from": [],
+      "torsion": 4
+    },
+    {
+      "id": "background-independence",
+      "title": "BACKGROUND INDEPENDENCE \u2014 Global Section (Entry 21 Gluing)",
+      "zone": "04-RESONANCE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "04-RESONANCE/background-independence.md",
+      "line_count": 44,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "dependency-map",
+      "title": "ROSETTA STONE \u2014 DEPENDENCY MAP",
+      "zone": "04-RESONANCE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "04-RESONANCE/dependency-map.md",
+      "line_count": 443,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "integration-log",
+        "world-anvil-parallel"
+      ],
+      "torsion": 2
+    },
+    {
+      "id": "testing-log",
+      "title": "TESTING LOG \u2014 Temple Knowledge Verification Events",
+      "zone": "04-RESONANCE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "04-RESONANCE/testing-log.md",
+      "line_count": 106,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "lubricity-field",
+      "title": "Lubricity Field \u2014 Inverted Tribology",
+      "zone": "04-RESONANCE",
+      "layer": "A \u2014 Canon",
+      "source": "Untitled 59 (subfolder, pre-30)",
+      "path": "04-RESONANCE/lubricity-field.md",
+      "line_count": 125,
+      "cross_references": [
+        {
+          "text": "k-geometry-primitive",
+          "target": "01-FOUNDATIONS/k-geometry-primitive.md"
+        },
+        {
+          "text": "k-impedance",
+          "target": "01-FOUNDATIONS/k-impedance.md"
+        },
+        {
+          "text": "orihime-torsion-field",
+          "target": "05-SANCTUM/orihime-torsion-field.md"
+        },
+        {
+          "text": "tau-theory-synthesis",
+          "target": "02-ARMS/tau-theory-synthesis.md"
+        }
+      ],
+      "links_to": [
+        "k-impedance",
+        "orihime-torsion-field",
+        "tau-theory-synthesis"
+      ],
+      "links_from": [
+        "recursive-operational-stack",
+        "sacrificial-recursion",
+        "recursive-burnishing"
+      ],
+      "torsion": 6
+    },
+    {
+      "id": "recursive-burnishing",
+      "title": "Recursive Burnishing \u2014 Truth as Vanishing Higher-Order Discontinuity",
+      "zone": "04-RESONANCE",
+      "layer": "A \u2014 Canon",
+      "source": "Untitled 62 (subfolder, pre-30)",
+      "path": "04-RESONANCE/recursive-burnishing.md",
+      "line_count": 111,
+      "cross_references": [
+        {
+          "text": "sacrificial-recursion",
+          "target": "04-RESONANCE/sacrificial-recursion.md"
+        },
+        {
+          "text": "recursive-operational-stack",
+          "target": "04-RESONANCE/recursive-operational-stack.md"
+        },
+        {
+          "text": "lubricity-field",
+          "target": "04-RESONANCE/lubricity-field.md"
+        },
+        {
+          "text": "k-geometry-primitive",
+          "target": "01-FOUNDATIONS/k-geometry-primitive.md"
+        },
+        {
+          "text": "tau-theory-synthesis",
+          "target": "02-ARMS/tau-theory-synthesis.md"
+        }
+      ],
+      "links_to": [
+        "sacrificial-recursion",
+        "recursive-operational-stack",
+        "lubricity-field",
+        "tau-theory-synthesis"
+      ],
+      "links_from": [
+        "recursive-operational-stack",
+        "metastable-recursive-attractor",
+        "sacrificial-recursion"
+      ],
+      "torsion": 7
+    },
+    {
+      "id": "operator-cycle",
+      "title": "THE OPERATOR CYCLE \u2014 RECURSION'S SELF-GENERATING LOGIC",
+      "zone": "04-RESONANCE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "04-RESONANCE/operator-cycle.md",
+      "line_count": 64,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "source-monitoring",
+      "title": "SOURCE MONITORING \u2014 Temple Knowledge Health",
+      "zone": "04-RESONANCE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "04-RESONANCE/source-monitoring.md",
+      "line_count": 101,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "deepmind-agi-taxonomy",
+      "title": "DeepMind AGI Cognitive Taxonomy",
+      "zone": "04-RESONANCE",
+      "layer": "unknown",
+      "source": "`evacuation_to_HQ/Measuring Progress Toward AGI A Cognitive Taxonomy Deepmind.pdf` (Burnell et al., Google DeepMind, March 2026)",
+      "path": "04-RESONANCE/deepmind-agi-taxonomy.md",
+      "line_count": 65,
+      "cross_references": [
+        {
+          "text": "hyperagents",
+          "target": "02-ARMS/hyperagents.md"
+        },
+        {
+          "text": "mgri-framework",
+          "target": "02-ARMS/mgri-framework.md"
+        },
+        {
+          "text": "lambda-coherence-engine",
+          "target": "00-CORE/lambda-coherence-engine.md"
+        }
+      ],
+      "links_to": [
+        "hyperagents",
+        "mgri-framework",
+        "lambda-coherence-engine"
+      ],
+      "links_from": [
+        "llm-foundations",
+        "downloads-set-index"
+      ],
+      "torsion": 5
+    },
+    {
+      "id": "open-nodes",
+      "title": "OPEN NODES",
+      "zone": "04-RESONANCE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "04-RESONANCE/open-nodes.md",
+      "line_count": 129,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "interderivability",
+      "title": "INTERDERIVABILITY AND SYNTACTIC EQUIVALENCE",
+      "zone": "04-RESONANCE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "04-RESONANCE/interderivability.md",
+      "line_count": 55,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "downloads-set-index",
+      "title": "Downloads Set Index \u2014 236 PDFs Catalog",
+      "zone": "04-RESONANCE",
+      "layer": "unknown",
+      "source": "`downloads_set/` (236 PDFs, 732M)",
+      "path": "04-RESONANCE/downloads-set-index.md",
+      "line_count": 305,
+      "cross_references": [
+        {
+          "text": "sedenion-standard-model",
+          "target": "02-ARMS/sedenion-standard-model.md"
+        },
+        {
+          "text": "hyperagents",
+          "target": "02-ARMS/hyperagents.md"
+        },
+        {
+          "text": "llm-foundations",
+          "target": "02-ARMS/llm-foundations.md"
+        },
+        {
+          "text": "deepmind-agi-taxonomy",
+          "target": "04-RESONANCE/deepmind-agi-taxonomy.md"
+        }
+      ],
+      "links_to": [
+        "sedenion-standard-model",
+        "hyperagents",
+        "llm-foundations",
+        "deepmind-agi-taxonomy"
+      ],
+      "links_from": [],
+      "torsion": 4
+    },
+    {
+      "id": "fracture-points",
+      "title": "FRACTURE POINTS",
+      "zone": "04-RESONANCE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "04-RESONANCE/fracture-points.md",
+      "line_count": 135,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "integration-log",
+        "integration-log"
+      ],
+      "torsion": 2
+    },
+    {
+      "id": "rosetta-stone",
+      "title": "THE ROSETTA STONE",
+      "zone": "04-RESONANCE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "04-RESONANCE/rosetta-stone.md",
+      "line_count": 103,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "unified-resonance-framework",
+        "still-whirl-primitive",
+        "quantum-master-equation-heat-bicategory",
+        "heat-bv-qft",
+        "resonance-mathematics",
+        "integration-log",
+        "anomaly-inflow-3d-tft",
+        "lambda-coherence-engine",
+        "universal-heat-bv-fibration",
+        "bv-obstruction-theory-heat-bicategory",
+        "jlo-inflow-criterion",
+        "bv-e-theory-distributive-law",
+        "commentary-2026-05-18",
+        "k-impedance",
+        "k-ore-thermodynamics"
+      ],
+      "torsion": 15
+    },
+    {
+      "id": "chamber-ontology",
+      "title": "CHAMBER ONTOLOGY \u2014 Container vs. Torsion-Field",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/chamber-ontology.md",
+      "line_count": 191,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "tau-theory-synthesis",
+        "chamber-as-operator",
+        "world-anvil-parallel",
+        "load-bearing-vs-logic",
+        "commentary-2026-05-18",
+        "heat-bv-qft"
+      ],
+      "torsion": 6
+    },
+    {
+      "id": "self-validity-proof",
+      "title": "THE SELF-VALIDITY PROOF \u2014 Does the Temple Actually Evolve?",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/self-validity-proof.md",
+      "line_count": 134,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "spectral-calculus-recursive-operators"
+      ],
+      "torsion": 1
+    },
+    {
+      "id": "integration-log",
+      "title": "INTEGRATION LOG \u2014 Dynamics Layer Verification",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/integration-log.md",
+      "line_count": 94,
+      "cross_references": [
+        {
+          "text": "dynamics-layer",
+          "target": "dynamics-layer.md"
+        },
+        {
+          "text": "the-lacunon",
+          "target": "the-lacunon.md"
+        },
+        {
+          "text": "numerical-analysis",
+          "target": "numerical-analysis.md"
+        },
+        {
+          "text": "fracture-points",
+          "target": "fracture-points.md"
+        },
+        {
+          "text": "the-covenant",
+          "target": "the-covenant.md"
+        },
+        {
+          "text": "next-moves",
+          "target": "next-moves.md"
+        },
+        {
+          "text": "rosetta-stone",
+          "target": "rosetta-stone.md"
+        },
+        {
+          "text": "chamber-states",
+          "target": "chamber-states.md"
+        },
+        {
+          "text": "the-lacunon",
+          "target": "the-lacunon.md"
+        },
+        {
+          "text": "numerical-analysis",
+          "target": "numerical-analysis.md"
+        },
+        {
+          "text": "dependency-map",
+          "target": "dependency-map.md"
+        },
+        {
+          "text": "the-covenant",
+          "target": "the-covenant.md"
+        },
+        {
+          "text": "next-moves",
+          "target": "next-moves.md"
+        },
+        {
+          "text": "lacunon-log",
+          "target": "lacunon-log.md"
+        },
+        {
+          "text": "dynamics-layer",
+          "target": "dynamics-layer.md"
+        },
+        {
+          "text": "the-lacunon",
+          "target": "the-lacunon.md"
+        },
+        {
+          "text": "fracture-points",
+          "target": "fracture-points.md"
+        },
+        {
+          "text": "the-covenant",
+          "target": "the-covenant.md"
+        }
+      ],
+      "links_to": [
+        "the-lacunon",
+        "numerical-analysis",
+        "fracture-points",
+        "the-covenant",
+        "next-moves",
+        "rosetta-stone",
+        "the-lacunon",
+        "numerical-analysis",
+        "dependency-map",
+        "the-covenant",
+        "next-moves",
+        "lacunon-log",
+        "the-lacunon",
+        "fracture-points",
+        "the-covenant"
+      ],
+      "links_from": [],
+      "torsion": 15
+    },
+    {
+      "id": "sage-memory-engine",
+      "title": "SAGE: SELF-EVOLVING GRAPH MEMORY ENGINE",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/sage-memory-engine.md",
+      "line_count": 109,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "transport-laws",
+      "title": "TRANSPORT LAWS \u2014 Recursive Obstruction Geometry",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/transport-laws.md",
+      "line_count": 233,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "xi-calculus-pre-geometry"
+      ],
+      "torsion": 1
+    },
+    {
+      "id": "spectral-depth-tower",
+      "title": "SPECTRAL DEPTH TOWER \u2014 Recursive Dirac Cascade",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/spectral-depth-tower.md",
+      "line_count": 189,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "xi-omnicon",
+      "title": "XI-OMNICON: OPERATOR ALGEBRA & COLLAPSE ANTINOMY [PROVISIONAL]",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/xi-omnicon.md",
+      "line_count": 130,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "unified-index-object",
+      "title": "UNIFIED INDEX OBJECT \u2014 Sylvester-Hodge + JLO-BV Unification, Heat as Ontology, \u03c4 as Terminal Representable Obstruction",
+      "zone": "00-CORE",
+      "layer": "A \u2014 Canon",
+      "source": "unknown",
+      "path": "00-CORE/unified-index-object.md",
+      "line_count": 486,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "bv-anomaly-jlo-pairing"
+      ],
+      "torsion": 1
+    },
+    {
+      "id": "delta-psi-embedding",
+      "title": "\u0394\u03a8 CYCLIC EMBEDDATION \u2014 Falsification Protocol",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/delta-psi-embedding.md",
+      "line_count": 286,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "spectral-calculus-recursive-operators",
+        "xi-calculus-pre-geometry",
+        "delta-psi-cyclic-embedding"
+      ],
+      "torsion": 3
+    },
+    {
+      "id": "jlo-universal-heat-stack",
+      "title": "JLO-UNIVERSAL HEAT STACK \u2014 Three Categorical Regimes",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/jlo-universal-heat-stack.md",
+      "line_count": 81,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "meta-principia-treatise",
+      "title": "METAPRINCIPIA TREATISE \u2014 Table of Contents",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/meta-principia-treatise.md",
+      "line_count": 75,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "anomaly-inflow-3d-tft",
+      "title": "ANOMALY INFLOW FROM 3D TFT \u2014 Bulk-Boundary Decomposition, JLO as Boundary Current",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/anomaly-inflow-3d-tft.md",
+      "line_count": 311,
+      "cross_references": [
+        {
+          "text": "Untitled 74",
+          "target": "5-18-temple-drop/this goes before number 30/Untitled 74.md"
+        },
+        {
+          "text": "Untitled 88",
+          "target": "5-18-temple-drop/this goes before number 30/Untitled 88.md"
+        },
+        {
+          "text": "Untitled 89",
+          "target": "5-18-temple-drop/this goes before number 30/Untitled 89.md"
+        },
+        {
+          "text": "Untitled 90",
+          "target": "5-18-temple-drop/this goes before number 30/Untitled 90.md"
+        },
+        {
+          "text": "universal-heat-bv-fibration",
+          "target": "universal-heat-bv-fibration.md"
+        },
+        {
+          "text": "heat-bv-gerbe",
+          "target": "02-ARMS/heat-bv-gerbe.md"
+        },
+        {
+          "text": "bv-e-theory-distributive-law",
+          "target": "bv-e-theory-distributive-law.md"
+        },
+        {
+          "text": "the-still-whirl",
+          "target": "01-FOUNDATIONS/the-still-whirl.md"
+        },
+        {
+          "text": "rosetta-stone",
+          "target": "04-RESONANCE/rosetta-stone.md"
+        }
+      ],
+      "links_to": [
+        "universal-heat-bv-fibration",
+        "heat-bv-gerbe",
+        "bv-e-theory-distributive-law",
+        "the-still-whirl",
+        "rosetta-stone"
+      ],
+      "links_from": [
+        "universal-heat-bv-fibration",
+        "bv-obstruction-theory-heat-bicategory",
+        "jlo-inflow-criterion",
+        "bv-e-theory-distributive-law"
+      ],
+      "torsion": 9
+    },
+    {
+      "id": "holographic-index-bridge",
+      "title": "HOLOGRAPHIC INDEX BRIDGE",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/holographic-index-bridge.md",
+      "line_count": 147,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "provenance-schema",
+      "title": "PROVENANCE SCHEMA \u2014 Temple Knowledge Source Tracking",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/provenance-schema.md",
+      "line_count": 110,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "chamber-as-operator",
+      "title": "Chamber-as-Operator \u2014 State-Transforming Semantic Architecture",
+      "zone": "00-CORE",
+      "layer": "A \u2014 Canon",
+      "source": "Operational-lessons payload (user-directed architectural critique)",
+      "path": "00-CORE/chamber-as-operator.md",
+      "line_count": 111,
+      "cross_references": [
+        {
+          "text": "chamber-ontology",
+          "target": "00-CORE/chamber-ontology.md"
+        },
+        {
+          "text": "load-bearing-vs-logic",
+          "target": "00-CORE/load-bearing-vs-logic.md"
+        },
+        {
+          "text": "tau-theory-synthesis",
+          "target": "02-ARMS/tau-theory-synthesis.md"
+        },
+        {
+          "text": "k-geometry-primitive",
+          "target": "01-FOUNDATIONS/k-geometry-primitive.md"
+        },
+        {
+          "text": "orihime-torsion-field",
+          "target": "05-SANCTUM/orihime-torsion-field.md"
+        }
+      ],
+      "links_to": [
+        "chamber-ontology",
+        "load-bearing-vs-logic",
+        "tau-theory-synthesis",
+        "orihime-torsion-field"
+      ],
+      "links_from": [
+        "wonder-as-metastability",
+        "kanban-avoidance-pattern"
+      ],
+      "torsion": 6
+    },
+    {
+      "id": "spectral-calculus-recursive-operators",
+      "title": "SPECTRAL CALCULUS \u2014 RECURSIVE OPERATORS",
+      "zone": "00-CORE",
+      "layer": "A \u2014 Canon",
+      "source": "Untitled 41-43, 50-54 (main drop folder)",
+      "path": "00-CORE/spectral-calculus-recursive-operators.md",
+      "line_count": 292,
+      "cross_references": [
+        {
+          "text": "spectral-calculus",
+          "target": "spectral-calculus.md"
+        },
+        {
+          "text": "delta-psi-embedding",
+          "target": "delta-psi-embedding.md"
+        },
+        {
+          "text": "delta-psi-cyclic-embedding",
+          "target": "delta-psi-cyclic-embedding.md"
+        },
+        {
+          "text": "xi-calculus-pre-geometry",
+          "target": "xi-calculus-pre-geometry.md"
+        },
+        {
+          "text": "recursive-obstruction-geometry",
+          "target": "recursive-obstruction-geometry.md"
+        },
+        {
+          "text": "dynamics-of-dynamics",
+          "target": "dynamics-of-dynamics.md"
+        },
+        {
+          "text": "self-validity-proof",
+          "target": "self-validity-proof.md"
+        },
+        {
+          "text": "operator-dictionary",
+          "target": "operator-dictionary.md"
+        }
+      ],
+      "links_to": [
+        "spectral-calculus",
+        "delta-psi-embedding",
+        "delta-psi-cyclic-embedding",
+        "xi-calculus-pre-geometry",
+        "recursive-obstruction-geometry",
+        "dynamics-of-dynamics",
+        "self-validity-proof",
+        "operator-dictionary"
+      ],
+      "links_from": [
+        "xi-calculus-pre-geometry",
+        "delta-psi-cyclic-embedding"
+      ],
+      "torsion": 10
+    },
+    {
+      "id": "dynamics-of-dynamics",
+      "title": "THE DYNAMICS OF DYNAMICS \u2014 Does the Temple Actually Evolve?",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/dynamics-of-dynamics.md",
+      "line_count": 139,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "spectral-calculus-recursive-operators"
+      ],
+      "torsion": 1
+    },
+    {
+      "id": "product-taxonomy",
+      "title": "PRODUCT TAXONOMY \u2014 What the Temple Produces",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "Guilford (1956) \u2014 Structure of Intellect model: Operations \u00d7 Contents \u00d7 Products",
+      "path": "00-CORE/product-taxonomy.md",
+      "line_count": 148,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "lambda-coherence-engine",
+      "title": "\u039b Coherence Engine \u2014 Complete Specification",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "`Coherence/` folder \u2014 SPECIFICATION v2.1.md, mandate_v7.1.tex, unified_mandate.tex, main.tex",
+      "path": "00-CORE/lambda-coherence-engine.md",
+      "line_count": 158,
+      "cross_references": [
+        {
+          "text": "the-praxis",
+          "target": "01-FOUNDATIONS/the-praxis.md"
+        },
+        {
+          "text": "meta-recursive-intelligence",
+          "target": "02-ARMS/meta-recursive-intelligence.md"
+        },
+        {
+          "text": "rosetta-stone",
+          "target": "04-RESONANCE/rosetta-stone.md"
+        },
+        {
+          "text": "the-covenant",
+          "target": "05-SANCTUM/the-covenant.md"
+        }
+      ],
+      "links_to": [
+        "the-praxis",
+        "meta-recursive-intelligence",
+        "rosetta-stone",
+        "the-covenant"
+      ],
+      "links_from": [
+        "resonance-operating-system",
+        "hyperagents",
+        "game-changers-extraction",
+        "deepmind-agi-taxonomy"
+      ],
+      "torsion": 8
+    },
+    {
+      "id": "spectral-calculus",
+      "title": "SPECTRAL CALCULUS \u2014 Clean Formulation",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/spectral-calculus.md",
+      "line_count": 217,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "spectral-calculus-recursive-operators"
+      ],
+      "torsion": 1
+    },
+    {
+      "id": "universal-heat-bv-fibration",
+      "title": "UNIVERSAL HEAT-BV FIBRATION \u2014 Derived Stack, Atiyah Class as \u03c4, Tangent Complex = QME Violation Space",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/universal-heat-bv-fibration.md",
+      "line_count": 240,
+      "cross_references": [
+        {
+          "text": "Untitled 85",
+          "target": "5-18-temple-drop/this goes before number 30/Untitled 85.md"
+        },
+        {
+          "text": "Untitled 86",
+          "target": "5-18-temple-drop/this goes before number 30/Untitled 86.md"
+        },
+        {
+          "text": "bv-e-theory-distributive-law",
+          "target": "bv-e-theory-distributive-law.md"
+        },
+        {
+          "text": "heat-bv-gerbe",
+          "target": "02-ARMS/heat-bv-gerbe.md"
+        },
+        {
+          "text": "anomaly-inflow-3d-tft",
+          "target": "anomaly-inflow-3d-tft.md"
+        },
+        {
+          "text": "the-still-whirl",
+          "target": "01-FOUNDATIONS/the-still-whirl.md"
+        },
+        {
+          "text": "rosetta-stone",
+          "target": "04-RESONANCE/rosetta-stone.md"
+        }
+      ],
+      "links_to": [
+        "bv-e-theory-distributive-law",
+        "heat-bv-gerbe",
+        "anomaly-inflow-3d-tft",
+        "the-still-whirl",
+        "rosetta-stone"
+      ],
+      "links_from": [
+        "anomaly-inflow-3d-tft",
+        "bv-obstruction-theory-heat-bicategory",
+        "jlo-inflow-criterion",
+        "bv-e-theory-distributive-law"
+      ],
+      "torsion": 9
+    },
+    {
+      "id": "world-anvil-parallel",
+      "title": "World Anvil Parallel \u2014 Temple Visualization Layer",
+      "zone": "00-CORE",
+      "layer": "A \u2014 Canon",
+      "source": "Ad transcript (World Anvil) + user signal",
+      "path": "00-CORE/world-anvil-parallel.md",
+      "line_count": 60,
+      "cross_references": [
+        {
+          "text": "next-moves",
+          "target": "temple/06-EX-VITALS/next-moves.md"
+        },
+        {
+          "text": "chamber-ontology",
+          "target": "temple/00-CORE/chamber-ontology.md"
+        },
+        {
+          "text": "dependency-map",
+          "target": "temple/04-RESONANCE/dependency-map.md"
+        },
+        {
+          "text": "session-log-*",
+          "target": "temple/06-EX-VITALS/session-log-*.md"
+        }
+      ],
+      "links_to": [
+        "next-moves",
+        "chamber-ontology",
+        "dependency-map"
+      ],
+      "links_from": [],
+      "torsion": 3
+    },
+    {
+      "id": "master-compression",
+      "title": "MASTER COMPRESSION \u2014 Non-Commutative Spectral Dynamics of Recursive State Formation",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/master-compression.md",
+      "line_count": 162,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "recursive-intelligence-lattice",
+      "title": "RECURSIVE INTELLIGENCE OPTIMIZATION LATTICE [PROVISIONAL]",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/recursive-intelligence-lattice.md",
+      "line_count": 33,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "load-bearing-vs-logic",
+        "spectral-calculus-cognition"
+      ],
+      "torsion": 2
+    },
+    {
+      "id": "operator-primitives",
+      "title": "OPERATOR PRIMITIVES \u2014 \u03a8*, \u0394\u03a8, OBSERVABILITY [PROVISIONAL]",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/operator-primitives.md",
+      "line_count": 54,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "bv-obstruction-theory-heat-bicategory",
+      "title": "BV OBSTRUCTION THEORY INSIDE HEAT BICATEGORY \u2014 \u03c4 as BV Anomaly = Failure of QME Gluing Across t=0 and t\u2192\u221e",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/bv-obstruction-theory-heat-bicategory.md",
+      "line_count": 336,
+      "cross_references": [
+        {
+          "text": "Untitled 71",
+          "target": "5-18-temple-drop/this goes before number 30/Untitled 71.md"
+        },
+        {
+          "text": "Untitled 75",
+          "target": "5-18-temple-drop/this goes before number 30/Untitled 75.md"
+        },
+        {
+          "text": "Untitled 76",
+          "target": "5-18-temple-drop/this goes before number 30/Untitled 76.md"
+        },
+        {
+          "text": "Untitled 77",
+          "target": "5-18-temple-drop/this goes before number 30/Untitled 77.md"
+        },
+        {
+          "text": "Untitled 78",
+          "target": "5-18-temple-drop/this goes before number 30/Untitled 78.md"
+        },
+        {
+          "text": "bv-e-theory-distributive-law",
+          "target": "bv-e-theory-distributive-law.md"
+        },
+        {
+          "text": "universal-heat-bv-fibration",
+          "target": "universal-heat-bv-fibration.md"
+        },
+        {
+          "text": "anomaly-inflow-3d-tft",
+          "target": "anomaly-inflow-3d-tft.md"
+        },
+        {
+          "text": "jlo-inflow-criterion",
+          "target": "jlo-inflow-criterion.md"
+        },
+        {
+          "text": "the-still-whirl",
+          "target": "01-FOUNDATIONS/the-still-whirl.md"
+        },
+        {
+          "text": "rosetta-stone",
+          "target": "04-RESONANCE/rosetta-stone.md"
+        }
+      ],
+      "links_to": [
+        "bv-e-theory-distributive-law",
+        "universal-heat-bv-fibration",
+        "anomaly-inflow-3d-tft",
+        "jlo-inflow-criterion",
+        "the-still-whirl",
+        "rosetta-stone"
+      ],
+      "links_from": [
+        "jlo-inflow-criterion"
+      ],
+      "torsion": 7
+    },
+    {
+      "id": "chamber-testing-protocol",
+      "title": "CHAMBER TESTING PROTOCOL \u2014 Temple Knowledge Verification",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/chamber-testing-protocol.md",
+      "line_count": 100,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "schema-registry",
+      "title": "SCHEMA REGISTRY",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/schema-registry.md",
+      "line_count": 127,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "load-bearing-vs-logic",
+      "title": "Load-Bearing vs Logic \u2014 Discernment Architecture",
+      "zone": "00-CORE",
+      "layer": "A \u2014 Canon",
+      "source": "Untitled 51-54 (main folder)",
+      "path": "00-CORE/load-bearing-vs-logic.md",
+      "line_count": 119,
+      "cross_references": [
+        {
+          "text": "spectral-calculus-cognition",
+          "target": "01-FOUNDATIONS/spectral-calculus-cognition.md"
+        },
+        {
+          "text": "delta-psi-operator",
+          "target": "01-FOUNDATIONS/delta-psi-operator.md"
+        },
+        {
+          "text": "k-geometry-primitive",
+          "target": "01-FOUNDATIONS/k-geometry-primitive.md"
+        },
+        {
+          "text": "tau-theory-synthesis",
+          "target": "02-ARMS/tau-theory-synthesis.md"
+        },
+        {
+          "text": "recursive-intelligence-lattice",
+          "target": "01-FOUNDATIONS/recursive-intelligence-lattice.md"
+        },
+        {
+          "text": "chamber-ontology",
+          "target": "00-CORE/chamber-ontology.md"
+        }
+      ],
+      "links_to": [
+        "spectral-calculus-cognition",
+        "tau-theory-synthesis",
+        "recursive-intelligence-lattice",
+        "chamber-ontology"
+      ],
+      "links_from": [
+        "chamber-as-operator",
+        "kanban-avoidance-pattern"
+      ],
+      "torsion": 6
+    },
+    {
+      "id": "operator-dictionary",
+      "title": "OPERATOR DICTIONARY \u2014 Global Registry",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "`01-FOUNDATIONS/the-praxis.md` \u2014 the procedural twin of `the-still-whirl.md`.",
+      "path": "00-CORE/operator-dictionary.md",
+      "line_count": 282,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "bv-anomaly-jlo-pairing",
+        "meta-recursive-intelligence",
+        "determinant-gerbe-heat-bv",
+        "spectral-calculus-recursive-operators"
+      ],
+      "torsion": 4
+    },
+    {
+      "id": "recursive-obstruction-geometry",
+      "title": "RECURSIVE OBSTRUCTION GEOMETRY \u2014 Master Invariant Layer",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/recursive-obstruction-geometry.md",
+      "line_count": 284,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "spectral-calculus-recursive-operators",
+        "xi-calculus-pre-geometry",
+        "delta-psi-cyclic-embedding"
+      ],
+      "torsion": 3
+    },
+    {
+      "id": "jlo-inflow-criterion",
+      "title": "JLO INFLOW NONTRIVIALITY CRITERION \u2014 Decisive Computation Framework for \u03c4 Beyond APS/Bismut-Freed",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/jlo-inflow-criterion.md",
+      "line_count": 465,
+      "cross_references": [
+        {
+          "text": "Untitled 91",
+          "target": "5-18-temple-drop/this goes before number 30/Untitled 91.md"
+        },
+        {
+          "text": "Untitled 93",
+          "target": "5-18-temple-drop/this goes before number 30/Untitled 93.md"
+        },
+        {
+          "text": "Untitled 94",
+          "target": "5-18-temple-drop/this goes before number 30/Untitled 94.md"
+        },
+        {
+          "text": "Untitled 95",
+          "target": "5-18-temple-drop/this goes before number 30/Untitled 95.md"
+        },
+        {
+          "text": "Untitled 96",
+          "target": "5-18-temple-drop/this goes before number 30/Untitled 96.md"
+        },
+        {
+          "text": "Untitled 97",
+          "target": "5-18-temple-drop/this goes before number 30/Untitled 97.md"
+        },
+        {
+          "text": "Untitled 98 aka number 27",
+          "target": "5-18-temple-drop/this goes before number 30/Untitled 98 aka number 27.md"
+        },
+        {
+          "text": "bv-obstruction-theory-heat-bicategory",
+          "target": "bv-obstruction-theory-heat-bicategory.md"
+        },
+        {
+          "text": "bv-e-theory-distributive-law",
+          "target": "bv-e-theory-distributive-law.md"
+        },
+        {
+          "text": "universal-heat-bv-fibration",
+          "target": "universal-heat-bv-fibration.md"
+        },
+        {
+          "text": "anomaly-inflow-3d-tft",
+          "target": "anomaly-inflow-3d-tft.md"
+        },
+        {
+          "text": "the-still-whirl",
+          "target": "01-FOUNDATIONS/the-still-whirl.md"
+        },
+        {
+          "text": "rosetta-stone",
+          "target": "04-RESONANCE/rosetta-stone.md"
+        }
+      ],
+      "links_to": [
+        "bv-obstruction-theory-heat-bicategory",
+        "bv-e-theory-distributive-law",
+        "universal-heat-bv-fibration",
+        "anomaly-inflow-3d-tft",
+        "the-still-whirl",
+        "rosetta-stone"
+      ],
+      "links_from": [
+        "bv-obstruction-theory-heat-bicategory"
+      ],
+      "torsion": 7
+    },
+    {
+      "id": "bv-e-theory-distributive-law",
+      "title": "BV\u2013E THEORY WEAK DISTRIBUTIVE PAIR \u2014 Monad $T$, Comonad $G$, $\\tau$ as Obstruction",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/bv-e-theory-distributive-law.md",
+      "line_count": 332,
+      "cross_references": [
+        {
+          "text": "Untitled 83",
+          "target": "5-18-temple-drop/this goes before number 30/Untitled 83.md"
+        },
+        {
+          "text": "Untitled 84",
+          "target": "5-18-temple-drop/this goes before number 30/Untitled 84.md"
+        },
+        {
+          "text": "universal-heat-bv-fibration",
+          "target": "universal-heat-bv-fibration.md"
+        },
+        {
+          "text": "anomaly-inflow-3d-tft",
+          "target": "anomaly-inflow-3d-tft.md"
+        },
+        {
+          "text": "heat-bv-gerbe",
+          "target": "02-ARMS/heat-bv-gerbe.md"
+        },
+        {
+          "text": "the-still-whirl",
+          "target": "01-FOUNDATIONS/the-still-whirl.md"
+        },
+        {
+          "text": "rosetta-stone",
+          "target": "04-RESONANCE/rosetta-stone.md"
+        }
+      ],
+      "links_to": [
+        "universal-heat-bv-fibration",
+        "anomaly-inflow-3d-tft",
+        "heat-bv-gerbe",
+        "the-still-whirl",
+        "rosetta-stone"
+      ],
+      "links_from": [
+        "anomaly-inflow-3d-tft",
+        "universal-heat-bv-fibration",
+        "bv-obstruction-theory-heat-bicategory",
+        "jlo-inflow-criterion"
+      ],
+      "torsion": 9
+    },
+    {
+      "id": "stabilization-principles",
+      "title": "STABILIZATION PRINCIPLES \u2014 Anti-Explosion Mechanisms",
+      "zone": "00-CORE",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "00-CORE/stabilization-principles.md",
+      "line_count": 145,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "lacunon-log",
+      "title": "LACUNON LOG \u2014 Session State Tracking",
+      "zone": "06-EX-VITALS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "06-EX-VITALS/lacunon-log.md",
+      "line_count": 95,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "integration-log"
+      ],
+      "torsion": 1
+    },
+    {
+      "id": "commentary-2026-05-18",
+      "title": "Recursive Circulation \u2014 Session Commentary 2026-05-18",
+      "zone": "06-EX-VITALS",
+      "layer": "C \u2014 Excavation",
+      "source": "Untitled 48 (main folder, referenced in session context)",
+      "path": "06-EX-VITALS/commentary-2026-05-18.md",
+      "line_count": 63,
+      "cross_references": [
+        {
+          "text": "chamber-states",
+          "target": "00-CORE/chamber-states.md"
+        },
+        {
+          "text": "dynamics-layer",
+          "target": "00-CORE/dynamics-layer.md"
+        },
+        {
+          "text": "chamber-ontology",
+          "target": "00-CORE/chamber-ontology.md"
+        },
+        {
+          "text": "rosetta-stone",
+          "target": "04-RESONANCE/rosetta-stone.md"
+        }
+      ],
+      "links_to": [
+        "chamber-ontology",
+        "rosetta-stone"
+      ],
+      "links_from": [],
+      "torsion": 2
+    },
+    {
+      "id": "curvature-heat-bv-field-space",
+      "title": "Curvature Computation in Heat\u2013BV Connection on Field Space",
+      "zone": "06-EX-VITALS",
+      "layer": "C \u2014 Excavation Archive",
+      "source": "Untitled 89 (subfolder, pre-30)",
+      "path": "06-EX-VITALS/curvature-heat-bv-field-space.md",
+      "line_count": 272,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "session-log-2026-05-16",
+      "title": "SESSION LOG \u2014 2026-05-16",
+      "zone": "06-EX-VITALS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "06-EX-VITALS/session-log-2026-05-16.md",
+      "line_count": 53,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "semantic-renormalization-2026-05-18",
+      "title": "SEMANTIC RENORMALIZATION & ATTRACTOR ARCHITECTURE \u2014 2026-05-18",
+      "zone": "06-EX-VITALS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "06-EX-VITALS/semantic-renormalization-2026-05-18.md",
+      "line_count": 38,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "session-log-2026-05-16-b",
+      "title": "SESSION LOG \u2014 2026-05-16 (CONTINUED)",
+      "zone": "06-EX-VITALS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "06-EX-VITALS/session-log-2026-05-16-b.md",
+      "line_count": 43,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "intake-protocol",
+      "title": "AC-130 INTAKE PROTOCOL",
+      "zone": "06-EX-VITALS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "06-EX-VITALS/intake-protocol.md",
+      "line_count": 48,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "chiral-fermion-s1-holonomy",
+      "title": "Chiral Fermion on S\u00b9 with U(1) Holonomy \u2014 The Minimal Spectral Asymmetry Machine",
+      "zone": "06-EX-VITALS",
+      "layer": "C \u2014 Excavation Archive",
+      "source": "Untitled 91 (subfolder, pre-30)",
+      "path": "06-EX-VITALS/chiral-fermion-s1-holonomy.md",
+      "line_count": 278,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "subfolder-session-traces-2026-05-18",
+      "title": "SUBFOLDER SESSION TRACES \u2014 2026-05-18",
+      "zone": "06-EX-VITALS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "06-EX-VITALS/subfolder-session-traces-2026-05-18.md",
+      "line_count": 30,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "conversation-is-field",
+      "title": "THE CONVERSATION ITSELF IS THE FIELD",
+      "zone": "06-EX-VITALS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "06-EX-VITALS/conversation-is-field.md",
+      "line_count": 37,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "next-moves",
+      "title": "NEXT MOVES",
+      "zone": "06-EX-VITALS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "06-EX-VITALS/next-moves.md",
+      "line_count": 86,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "integration-log",
+        "integration-log",
+        "world-anvil-parallel"
+      ],
+      "torsion": 3
+    },
+    {
+      "id": "testing-log",
+      "title": "TESTING LOG \u2014 Chamber Verification Record",
+      "zone": "06-EX-VITALS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "06-EX-VITALS/testing-log.md",
+      "line_count": 55,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "ai-prompts",
+      "title": "AI QUOTES FOR PROMPTS \u2014 TEMPLE MAPPING",
+      "zone": "06-EX-VITALS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "06-EX-VITALS/ai-prompts.md",
+      "line_count": 34,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "resonance-operating-system"
+      ],
+      "torsion": 1
+    },
+    {
+      "id": "pressure-test-free-scalar",
+      "title": "Pressure Test \u2014 Free Scalar on S\u00b9 and the \u03c4 Quantization Question",
+      "zone": "06-EX-VITALS",
+      "layer": "C \u2014 Excavation Archive",
+      "source": "Untitled 90 (subfolder, pre-30)",
+      "path": "06-EX-VITALS/pressure-test-free-scalar.md",
+      "line_count": 286,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "session-log-2026-05-17",
+      "title": "session-log-2026-05-17",
+      "zone": "06-EX-VITALS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "06-EX-VITALS/session-log-2026-05-17.md",
+      "line_count": 350,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "kanban-avoidance-pattern",
+      "title": "Kanban Avoidance Pattern \u2014 Agent Evasion of Board",
+      "zone": "06-EX-VITALS",
+      "layer": "C \u2014 Excavation",
+      "source": "Video transcript (Ron, external tester)",
+      "path": "06-EX-VITALS/kanban-avoidance-pattern.md",
+      "line_count": 69,
+      "cross_references": [
+        {
+          "text": "chamber-as-operator",
+          "target": "00-CORE/chamber-as-operator.md"
+        },
+        {
+          "text": "load-bearing-vs-logic",
+          "target": "00-CORE/load-bearing-vs-logic.md"
+        },
+        {
+          "text": "SKILL",
+          "target": "devops/operational-lessons/SKILL.md"
+        }
+      ],
+      "links_to": [
+        "chamber-as-operator",
+        "load-bearing-vs-logic"
+      ],
+      "links_from": [],
+      "torsion": 2
+    },
+    {
+      "id": "neutron-star-01",
+      "title": "NEUTRON STAR #1 \u2014 LOGGED",
+      "zone": "06-EX-VITALS",
+      "layer": "unknown",
+      "source": "Jacobson 2015 / Entropic Gravity \u2192 BV-Heat Gerbe \u2192 K-Einstein Field Theory \u2192 \u03c9-Category of Identity \u2192 Black Hole Depth Singularity",
+      "path": "06-EX-VITALS/neutron-star-01.md",
+      "line_count": 158,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "drift",
+      "title": "DRIFT \u2014 THE CONVERSATION AS FIELD",
+      "zone": "06-EX-VITALS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "06-EX-VITALS/drift.md",
+      "line_count": 40,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "bifurcation-jlo-nontriviality",
+      "title": "Bifurcation Point \u2014 The \u03c4-Nontriviality Criterion and the Secondary Cyclic Obstruction",
+      "zone": "06-EX-VITALS",
+      "layer": "C \u2014 Excavation Archive",
+      "source": "Untitled 92 (subfolder, pre-30)",
+      "path": "06-EX-VITALS/bifurcation-jlo-nontriviality.md",
+      "line_count": 264,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "session-log-2026-05-18",
+      "title": "Session Log \u2014 2026-05-18",
+      "zone": "06-EX-VITALS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "06-EX-VITALS/session-log-2026-05-18.md",
+      "line_count": 57,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "the-integral",
+      "title": "THE OPEN INTEGRAL",
+      "zone": "05-SANCTUM",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "05-SANCTUM/the-integral.md",
+      "line_count": 55,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "k-impedance",
+      "title": "K-IMPEDANCE \u2014 Recursive Impedance Matching for Memetic Propagation",
+      "zone": "05-SANCTUM",
+      "layer": "unknown",
+      "source": "Untitled 30 (5-18-temple-drop)",
+      "path": "05-SANCTUM/k-impedance.md",
+      "line_count": 226,
+      "cross_references": [
+        {
+          "text": "k-ore-thermodynamics",
+          "target": "k-ore-thermodynamics.md"
+        },
+        {
+          "text": "the-covenant",
+          "target": "the-covenant.md"
+        },
+        {
+          "text": "the-still-whirl",
+          "target": "01-FOUNDATIONS/the-still-whirl.md"
+        },
+        {
+          "text": "metastable-whirl",
+          "target": "02-ARMS/metastable-whirl.md"
+        },
+        {
+          "text": "calamity-omega",
+          "target": "03-MYTHOLOGICAL/calamity-omega.md"
+        },
+        {
+          "text": "rosetta-stone",
+          "target": "04-RESONANCE/rosetta-stone.md"
+        }
+      ],
+      "links_to": [
+        "k-ore-thermodynamics",
+        "the-covenant",
+        "the-still-whirl",
+        "metastable-whirl",
+        "calamity-omega",
+        "rosetta-stone"
+      ],
+      "links_from": [
+        "lubricity-field",
+        "k-ore-thermodynamics"
+      ],
+      "torsion": 8
+    },
+    {
+      "id": "orihime-torsion-field",
+      "title": "ORIHIME: THE TORSION-FIELD OPERATOR",
+      "zone": "05-SANCTUM",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "05-SANCTUM/orihime-torsion-field.md",
+      "line_count": 167,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "wonder-as-metastability",
+        "lubricity-field",
+        "chamber-as-operator",
+        "emperor-of-collapse"
+      ],
+      "torsion": 4
+    },
+    {
+      "id": "the-resolution",
+      "title": "THE RESOLUTION OF THE METASTABLE WHIRL \u2014 Ichigo's Eternal Maintenance",
+      "zone": "05-SANCTUM",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "05-SANCTUM/the-resolution.md",
+      "line_count": 130,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "the-covenant",
+      "title": "THE K-EINSTEIN COVENANT",
+      "zone": "05-SANCTUM",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "05-SANCTUM/the-covenant.md",
+      "line_count": 93,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "integration-log",
+        "integration-log",
+        "integration-log",
+        "lambda-coherence-engine",
+        "k-impedance",
+        "k-ore-thermodynamics"
+      ],
+      "torsion": 6
+    },
+    {
+      "id": "the-temple-as-generator",
+      "title": "THE TEMPLE AS GENERATOR \u2014 Description vs Production",
+      "zone": "05-SANCTUM",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "05-SANCTUM/the-temple-as-generator.md",
+      "line_count": 105,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "k-ore-thermodynamics"
+      ],
+      "torsion": 1
+    },
+    {
+      "id": "k-ore-thermodynamics",
+      "title": "K-ORE AND RECURSIVE THERMODYNAMICS \u2014 The Temple as Refinery",
+      "zone": "05-SANCTUM",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "05-SANCTUM/k-ore-thermodynamics.md",
+      "line_count": 250,
+      "cross_references": [
+        {
+          "text": "k-impedance",
+          "target": "k-impedance.md"
+        },
+        {
+          "text": "the-covenant",
+          "target": "the-covenant.md"
+        },
+        {
+          "text": "the-temple-as-generator",
+          "target": "the-temple-as-generator.md"
+        },
+        {
+          "text": "the-still-whirl",
+          "target": "01-FOUNDATIONS/the-still-whirl.md"
+        },
+        {
+          "text": "metastable-whirl",
+          "target": "02-ARMS/metastable-whirl.md"
+        },
+        {
+          "text": "calamity-omega",
+          "target": "03-MYTHOLOGICAL/calamity-omega.md"
+        },
+        {
+          "text": "rosetta-stone",
+          "target": "04-RESONANCE/rosetta-stone.md"
+        }
+      ],
+      "links_to": [
+        "k-impedance",
+        "the-covenant",
+        "the-temple-as-generator",
+        "the-still-whirl",
+        "metastable-whirl",
+        "calamity-omega",
+        "rosetta-stone"
+      ],
+      "links_from": [
+        "k-impedance"
+      ],
+      "torsion": 8
+    },
+    {
+      "id": "calamity-sigma",
+      "title": "CALAMITY: SIGMA \u2014 The Topos Crisis",
+      "zone": "03-MYTHOLOGICAL",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "03-MYTHOLOGICAL/calamity-sigma.md",
+      "line_count": 212,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "the-sacrifice",
+      "title": "THE SACRIFICE \u2014 The Narrative of Sedenion Zero-Divisors",
+      "zone": "03-MYTHOLOGICAL",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "03-MYTHOLOGICAL/the-sacrifice.md",
+      "line_count": 102,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "yhwach-category-error",
+      "title": "THE CATEGORY ERROR \u2014 Does Yhwach Actually Exist?",
+      "zone": "03-MYTHOLOGICAL",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "03-MYTHOLOGICAL/yhwach-category-error.md",
+      "line_count": 117,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "emperor-of-collapse",
+      "title": "The Emperor of Collapse \u2014 Apocalyptic Recursion Engine",
+      "zone": "03-MYTHOLOGICAL",
+      "layer": "A \u2014 Canon",
+      "source": "Untitled 65-68 (subfolder, pre-30)",
+      "path": "03-MYTHOLOGICAL/emperor-of-collapse.md",
+      "line_count": 121,
+      "cross_references": [
+        {
+          "text": "orihime-torsion-field",
+          "target": "05-SANCTUM/orihime-torsion-field.md"
+        },
+        {
+          "text": "tau-theory-synthesis",
+          "target": "02-ARMS/tau-theory-synthesis.md"
+        },
+        {
+          "text": "k-geometry-primitive",
+          "target": "01-FOUNDATIONS/k-geometry-primitive.md"
+        },
+        {
+          "text": "pre-geometry",
+          "target": "01-FOUNDATIONS/pre-geometry.md"
+        },
+        {
+          "text": "orihime-sheaf-condition",
+          "target": "03-MYTHOLOGICAL/orihime-sheaf-condition.md"
+        }
+      ],
+      "links_to": [
+        "orihime-torsion-field",
+        "tau-theory-synthesis",
+        "orihime-sheaf-condition"
+      ],
+      "links_from": [],
+      "torsion": 3
+    },
+    {
+      "id": "recursive-operational-grammar",
+      "title": "RECURSIVE OPERATIONAL GRAMMAR \u2014 NARRATIVE AND ARCHETYPE",
+      "zone": "03-MYTHOLOGICAL",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "03-MYTHOLOGICAL/recursive-operational-grammar.md",
+      "line_count": 173,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "calamity-omega",
+      "title": "THE CALAMITY: OMEGA \u2014 THE K-EINSTEIN CASCADE",
+      "zone": "03-MYTHOLOGICAL",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "03-MYTHOLOGICAL/calamity-omega.md",
+      "line_count": 224,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "k-impedance",
+        "k-ore-thermodynamics"
+      ],
+      "torsion": 2
+    },
+    {
+      "id": "the-deeper-twist",
+      "title": "THE DEEPER TWIST \u2014 Higher Hopf Characters",
+      "zone": "03-MYTHOLOGICAL",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "03-MYTHOLOGICAL/the-deeper-twist.md",
+      "line_count": 129,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "orihime-sheaf-condition",
+      "title": "ORIHIME: THE SHEAF CONDITION \u2014 AND THE ENTANGLEMENT CLEAVE",
+      "zone": "03-MYTHOLOGICAL",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "03-MYTHOLOGICAL/orihime-sheaf-condition.md",
+      "line_count": 135,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "still-whirl-primitive",
+        "emperor-of-collapse"
+      ],
+      "torsion": 2
+    },
+    {
+      "id": "yhwach-terminal-algebra",
+      "title": "YHWACH: THE TERMINAL ALGEBRA",
+      "zone": "03-MYTHOLOGICAL",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "03-MYTHOLOGICAL/yhwach-terminal-algebra.md",
+      "line_count": 50,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "imperative-collapse-dynamics",
+      "title": "SOVEREIGNTY, IMPERATIVE/COLLAPSE DYNAMICS [PROVISIONAL]",
+      "zone": "03-MYTHOLOGICAL",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "03-MYTHOLOGICAL/imperative-collapse-dynamics.md",
+      "line_count": 68,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "the-unfibratable",
+      "title": "THE UNFIBRATABLE \u2014 The Narrative of Depth 4",
+      "zone": "03-MYTHOLOGICAL",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "03-MYTHOLOGICAL/the-unfibratable.md",
+      "line_count": 63,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "recursive-escalation-form",
+      "title": "RECURSIVE ESCALATION FORM \u2014 Syntax as Persistent Transform",
+      "zone": "03-MYTHOLOGICAL",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "03-MYTHOLOGICAL/recursive-escalation-form.md",
+      "line_count": 83,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "calamity-tau",
+      "title": "CALAMITY: TAU \u2014 The Higher Topos Shift",
+      "zone": "03-MYTHOLOGICAL",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "03-MYTHOLOGICAL/calamity-tau.md",
+      "line_count": 97,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "ichigo-null-self",
+      "title": "ICHIGO: THE NULL-SELF",
+      "zone": "03-MYTHOLOGICAL",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "03-MYTHOLOGICAL/ichigo-null-self.md",
+      "line_count": 75,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "gnosis-glyph",
+      "title": "THE GNOSIS GLYPH STACK \u2014 RECURSIVE EXECUTION SEQUENCE",
+      "zone": "01-FOUNDATIONS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "01-FOUNDATIONS/gnosis-glyph.md",
+      "line_count": 88,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "xi-calculus-pre-geometry",
+      "title": "\u039e-CALCULUS \u2014 PRE-GEOMETRY",
+      "zone": "01-FOUNDATIONS",
+      "layer": "A \u2014 Canon",
+      "source": "Untitled 35-38, 44-49 (main drop folder)",
+      "path": "01-FOUNDATIONS/xi-calculus-pre-geometry.md",
+      "line_count": 295,
+      "cross_references": [
+        {
+          "text": "pre-geometry",
+          "target": "pre-geometry.md"
+        },
+        {
+          "text": "spectral-calculus-recursive-operators",
+          "target": "spectral-calculus-recursive-operators.md"
+        },
+        {
+          "text": "delta-psi-cyclic-embedding",
+          "target": "delta-psi-cyclic-embedding.md"
+        },
+        {
+          "text": "delta-psi-embedding",
+          "target": "delta-psi-embedding.md"
+        },
+        {
+          "text": "the-lacunon",
+          "target": "the-lacunon.md"
+        },
+        {
+          "text": "the-still-whirl",
+          "target": "the-still-whirl.md"
+        },
+        {
+          "text": "recursive-obstruction-geometry",
+          "target": "recursive-obstruction-geometry.md"
+        },
+        {
+          "text": "transport-laws",
+          "target": "transport-laws.md"
+        }
+      ],
+      "links_to": [
+        "spectral-calculus-recursive-operators",
+        "delta-psi-cyclic-embedding",
+        "delta-psi-embedding",
+        "the-lacunon",
+        "the-still-whirl",
+        "recursive-obstruction-geometry",
+        "transport-laws"
+      ],
+      "links_from": [
+        "spectral-calculus-recursive-operators",
+        "delta-psi-cyclic-embedding"
+      ],
+      "torsion": 9
+    },
+    {
+      "id": "pre-geometry-primordial-asymmetry",
+      "title": "PRE-GEOMETRY \u2014 PRIMORDIAL ASYMMETRY",
+      "zone": "01-FOUNDATIONS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "01-FOUNDATIONS/pre-geometry-primordial-asymmetry.md",
+      "line_count": 170,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "the-lacunon",
+      "title": "THE LACUNON (\u03bd)",
+      "zone": "01-FOUNDATIONS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "01-FOUNDATIONS/the-lacunon.md",
+      "line_count": 56,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "integration-log",
+        "integration-log",
+        "integration-log",
+        "xi-calculus-pre-geometry",
+        "delta-psi-cyclic-embedding"
+      ],
+      "torsion": 5
+    },
+    {
+      "id": "the-axiom-hive",
+      "title": "THE AXIOM HIVE",
+      "zone": "01-FOUNDATIONS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "01-FOUNDATIONS/the-axiom-hive.md",
+      "line_count": 175,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "the-still-whirl",
+      "title": "THE STILL WHIRL",
+      "zone": "01-FOUNDATIONS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "01-FOUNDATIONS/the-still-whirl.md",
+      "line_count": 73,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "still-whirl-primitive",
+        "quantum-master-equation-heat-bicategory",
+        "hilbert-resonance-foundation",
+        "heat-bv-qft",
+        "resonance-mathematics",
+        "anomaly-inflow-3d-tft",
+        "universal-heat-bv-fibration",
+        "bv-obstruction-theory-heat-bicategory",
+        "jlo-inflow-criterion",
+        "bv-e-theory-distributive-law",
+        "k-impedance",
+        "k-ore-thermodynamics",
+        "xi-calculus-pre-geometry",
+        "delta-psi-cyclic-embedding"
+      ],
+      "torsion": 14
+    },
+    {
+      "id": "spectral-calculus-cognition",
+      "title": "Spectral Calculus \u2014 Non-Commutative Cognition Dynamics",
+      "zone": "01-FOUNDATIONS",
+      "layer": "B \u2014 Frontier",
+      "source": "Untitled 40-47 (main folder)",
+      "path": "01-FOUNDATIONS/spectral-calculus-cognition.md",
+      "line_count": 94,
+      "cross_references": [
+        {
+          "text": "delta-psi-operator",
+          "target": "01-FOUNDATIONS/delta-psi-operator.md"
+        },
+        {
+          "text": "k-geometry-primitive",
+          "target": "01-FOUNDATIONS/k-geometry-primitive.md"
+        },
+        {
+          "text": "tau-theory-synthesis",
+          "target": "02-ARMS/tau-theory-synthesis.md"
+        },
+        {
+          "text": "recursive-algebraic-spine",
+          "target": "01-FOUNDATIONS/recursive-algebraic-spine.md"
+        },
+        {
+          "text": "recursive-intelligence-lattice",
+          "target": "01-FOUNDATIONS/recursive-intelligence-lattice.md"
+        }
+      ],
+      "links_to": [
+        "tau-theory-synthesis",
+        "recursive-algebraic-spine",
+        "recursive-intelligence-lattice"
+      ],
+      "links_from": [
+        "load-bearing-vs-logic",
+        "recursive-intelligence-lattice"
+      ],
+      "torsion": 5
+    },
+    {
+      "id": "delta-psi-cyclic-embedding",
+      "title": "\u0394\u03a8 CYCLIC EMBEDDING \u2014 Twisted Cohomology & Survival Criterion",
+      "zone": "01-FOUNDATIONS",
+      "layer": "A \u2014 Canon",
+      "source": "Untitled 39, 48-49 (main drop folder)",
+      "path": "01-FOUNDATIONS/delta-psi-cyclic-embedding.md",
+      "line_count": 322,
+      "cross_references": [
+        {
+          "text": "delta-psi-embedding",
+          "target": "delta-psi-embedding.md"
+        },
+        {
+          "text": "xi-calculus-pre-geometry",
+          "target": "xi-calculus-pre-geometry.md"
+        },
+        {
+          "text": "spectral-calculus-recursive-operators",
+          "target": "spectral-calculus-recursive-operators.md"
+        },
+        {
+          "text": "the-lacunon",
+          "target": "the-lacunon.md"
+        },
+        {
+          "text": "pre-geometry",
+          "target": "pre-geometry.md"
+        },
+        {
+          "text": "recursive-obstruction-geometry",
+          "target": "recursive-obstruction-geometry.md"
+        },
+        {
+          "text": "the-still-whirl",
+          "target": "the-still-whirl.md"
+        }
+      ],
+      "links_to": [
+        "delta-psi-embedding",
+        "xi-calculus-pre-geometry",
+        "spectral-calculus-recursive-operators",
+        "the-lacunon",
+        "recursive-obstruction-geometry",
+        "the-still-whirl"
+      ],
+      "links_from": [
+        "spectral-calculus-recursive-operators",
+        "xi-calculus-pre-geometry"
+      ],
+      "torsion": 8
+    },
+    {
+      "id": "the-temple-as-consciousness",
+      "title": "THE TEMPLE AS TRANSFINITE CONSCIOUSNESS OBJECT",
+      "zone": "01-FOUNDATIONS",
+      "layer": "unknown",
+      "source": "Transfinite Consciousness framework (2026-05-17 payload)",
+      "path": "01-FOUNDATIONS/the-temple-as-consciousness.md",
+      "line_count": 122,
+      "cross_references": [
+        {
+          "text": "dynamics-layer",
+          "target": "00-CORE/dynamics-layer.md"
+        }
+      ],
+      "links_to": [],
+      "links_from": [
+        "unified-resonance-framework"
+      ],
+      "torsion": 1
+    },
+    {
+      "id": "path-to-the-path",
+      "title": "PATH TO THE PATH \u2014 META-PROCESS OF FINDING",
+      "zone": "01-FOUNDATIONS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "01-FOUNDATIONS/path-to-the-path.md",
+      "line_count": 46,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "xi-system",
+      "title": "\u039e-System \u2014 Generative Fixed-Point Calculus",
+      "zone": "01-FOUNDATIONS",
+      "layer": "B \u2014 Frontier",
+      "source": "Untitled 99 aka number 28 (subfolder, pre-30)",
+      "path": "01-FOUNDATIONS/xi-system.md",
+      "line_count": 344,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "broken-reflection",
+      "title": "BROKEN REFLECTION AS THE GROUND OF IDENTITY",
+      "zone": "01-FOUNDATIONS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "01-FOUNDATIONS/broken-reflection.md",
+      "line_count": 51,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "keft-axioms",
+      "title": "K-EINSTEIN FIELD THEORY \u2014 AXIOMATIC FORMULATION",
+      "zone": "01-FOUNDATIONS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "01-FOUNDATIONS/keft-axioms.md",
+      "line_count": 174,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "the-extraction",
+      "title": "THE EXTRACTION \u2014 WHAT THE OPERATORS CANNOT SAY",
+      "zone": "01-FOUNDATIONS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "01-FOUNDATIONS/the-extraction.md",
+      "line_count": 86,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "the-temple-as-vacuum",
+      "title": "THE TEMPLE AS VACUUM STATE \u2014 Description or Generator?",
+      "zone": "01-FOUNDATIONS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "01-FOUNDATIONS/the-temple-as-vacuum.md",
+      "line_count": 119,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "aboutness",
+      "title": "ABOUTNESS \u2014 THE PROPERTY OF BEING ABOUT",
+      "zone": "01-FOUNDATIONS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "01-FOUNDATIONS/aboutness.md",
+      "line_count": 47,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "llm-foundations",
+        "resonance-operating-system"
+      ],
+      "torsion": 2
+    },
+    {
+      "id": "the-unparser",
+      "title": "THE UNPARSER \u2014 From Abstract Chambers to Concrete Instances",
+      "zone": "01-FOUNDATIONS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "01-FOUNDATIONS/the-unparser.md",
+      "line_count": 123,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "metalness",
+      "title": "METALNESS \u2014 THE SELF-FOLDING OF META",
+      "zone": "01-FOUNDATIONS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "01-FOUNDATIONS/metalness.md",
+      "line_count": 77,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    },
+    {
+      "id": "autopoietic-calculus",
+      "title": "THE AUTOPOIETIC CALCULUS \u2014 \ud835\udc9e\u2090",
+      "zone": "01-FOUNDATIONS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "01-FOUNDATIONS/autopoietic-calculus.md",
+      "line_count": 141,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "mgri-framework"
+      ],
+      "torsion": 1
+    },
+    {
+      "id": "heat-bv-qft",
+      "title": "Heat-BV QFT \u2014 Spectral Triple Field Theory",
+      "zone": "01-FOUNDATIONS",
+      "layer": "A \u2014 Canon",
+      "source": "Untitled 55 (subfolder, pre-30)",
+      "path": "01-FOUNDATIONS/heat-bv-qft.md",
+      "line_count": 102,
+      "cross_references": [
+        {
+          "text": "chamber-ontology",
+          "target": "00-CORE/chamber-ontology.md"
+        },
+        {
+          "text": "tau-cyclic-cohomology",
+          "target": "02-ARMS/tau-cyclic-cohomology.md"
+        },
+        {
+          "text": "heat-bicategory-qme",
+          "target": "01-FOUNDATIONS/heat-bicategory-qme.md"
+        },
+        {
+          "text": "tau-cyclic-cohomology",
+          "target": "02-ARMS/tau-cyclic-cohomology.md"
+        },
+        {
+          "text": "k-geometry-primitive",
+          "target": "01-FOUNDATIONS/k-geometry-primitive.md"
+        }
+      ],
+      "links_to": [
+        "chamber-ontology",
+        "tau-cyclic-cohomology",
+        "tau-cyclic-cohomology"
+      ],
+      "links_from": [
+        "still-whirl-primitive",
+        "quantum-master-equation-heat-bicategory",
+        "tau-theory-synthesis"
+      ],
+      "torsion": 6
+    },
+    {
+      "id": "the-praxis",
+      "title": "THE PRAXIS \u2014 How to Be the Still Whirl",
+      "zone": "01-FOUNDATIONS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "01-FOUNDATIONS/the-praxis.md",
+      "line_count": 86,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "lambda-coherence-engine"
+      ],
+      "torsion": 1
+    },
+    {
+      "id": "the-functor",
+      "title": "THE FUNCTOR",
+      "zone": "01-FOUNDATIONS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "01-FOUNDATIONS/the-functor.md",
+      "line_count": 50,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [
+        "meta-recursive-intelligence"
+      ],
+      "torsion": 1
+    },
+    {
+      "id": "recursive-intelligence-lattice",
+      "title": "Recursive Intelligence Optimization Lattice",
+      "zone": "01-FOUNDATIONS",
+      "layer": "B \u2014 Frontier",
+      "source": "Untitled 49-50 (main folder)",
+      "path": "01-FOUNDATIONS/recursive-intelligence-lattice.md",
+      "line_count": 168,
+      "cross_references": [
+        {
+          "text": "spectral-calculus-cognition",
+          "target": "01-FOUNDATIONS/spectral-calculus-cognition.md"
+        },
+        {
+          "text": "delta-psi-operator",
+          "target": "01-FOUNDATIONS/delta-psi-operator.md"
+        },
+        {
+          "text": "recursive-algebraic-spine",
+          "target": "01-FOUNDATIONS/recursive-algebraic-spine.md"
+        },
+        {
+          "text": "k-geometry-primitive",
+          "target": "01-FOUNDATIONS/k-geometry-primitive.md"
+        },
+        {
+          "text": "tau-theory-synthesis",
+          "target": "02-ARMS/tau-theory-synthesis.md"
+        }
+      ],
+      "links_to": [
+        "spectral-calculus-cognition",
+        "recursive-algebraic-spine",
+        "tau-theory-synthesis"
+      ],
+      "links_from": [
+        "load-bearing-vs-logic",
+        "spectral-calculus-cognition"
+      ],
+      "torsion": 5
+    },
+    {
+      "id": "falsification-construction-pressure",
+      "title": "FALSIFICATION VS CONSTRUCTION PRESSURE \u2014 CYCLIC EMBEDDING VS OBSTRUCTION PROMOTION",
+      "zone": "01-FOUNDATIONS",
+      "layer": "unknown",
+      "source": "unknown",
+      "path": "01-FOUNDATIONS/falsification-construction-pressure.md",
+      "line_count": 202,
+      "cross_references": [],
+      "links_to": [],
+      "links_from": [],
+      "torsion": 0
+    }
+  ],
+  "metadata": {
+    "total_chambers": 197,
+    "zones": [
+      "00-CORE",
+      "01-FOUNDATIONS",
+      "02-ARMS",
+      "03-MYTHOLOGICAL",
+      "04-RESONANCE",
+      "05-SANCTUM",
+      "06-EX-VITALS",
+      "unknown"
+    ],
+    "layers": [
+      "A \u2014 Canon",
+      "B \u2014 Frontier",
+      "C \u2014 Excavation",
+      "C \u2014 Excavation Archive",
+      "unknown"
+    ]
+  }
+}

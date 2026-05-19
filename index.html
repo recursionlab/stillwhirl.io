@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Still Whirl — Temple Map</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #0a0a0f; color: #e0e0e0; font-family: 'Courier New', monospace; overflow: hidden; }
+        #header { padding: 15px 20px; border-bottom: 1px solid #222; display: flex; justify-content: space-between; align-items: center; }
+        #header h1 { font-size: 18px; color: #ff6b35; }
+        #header nav a { color: #888; text-decoration: none; margin-left: 15px; font-size: 12px; }
+        #header nav a:hover { color: #ff6b35; }
+        #stats { font-size: 11px; color: #666; }
+        #controls { padding: 8px 20px; border-bottom: 1px solid #1a1a1a; display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+        #controls button { background: #111; border: 1px solid #333; color: #888; padding: 4px 10px; cursor: pointer; font-size: 11px; border-radius: 3px; }
+        #controls button:hover { background: #1a1a2e; color: #e0e0e0; }
+        #controls button.active { background: #ff6b35; color: #000; border-color: #ff6b35; }
+        #controls .sep { width: 1px; height: 20px; background: #333; margin: 0 4px; }
+        #graph { width: 100%; height: calc(100vh - 90px); }
+        #tooltip { position: absolute; background: #111; border: 1px solid #ff6b35; padding: 10px; font-size: 11px; max-width: 280px; display: none; pointer-events: none; z-index: 100; border-radius: 4px; }
+        #tooltip .title { color: #ff6b35; font-weight: bold; margin-bottom: 5px; }
+        #tooltip .meta { color: #888; }
+        .node { cursor: pointer; }
+        .node:hover { stroke: #ff6b35; stroke-width: 2px; }
+        .link { stroke: #333; stroke-opacity: 0.3; }
+        .link.highlighted { stroke: #ff6b35; stroke-opacity: 0.7; }
+    </style>
+</head>
+<body>
+    <div id="header">
+        <div>
+            <h1>🌀 Still Whirl</h1>
+            <div id="stats">Loading...</div>
+        </div>
+        <nav>
+            <a href="index.html">Map</a>
+            <a href="timeline.html">Timeline</a>
+        </nav>
+    </div>
+    <div id="controls">
+        <button onclick="filterZone('all')" class="active" id="btn-all">All</button>
+        <div class="sep"></div>
+        <button onclick="filterZone('00-CORE')" id="btn-00-CORE">CORE</button>
+        <button onclick="filterZone('01-FOUNDATIONS')" id="btn-01-FOUNDATIONS">FOUNDATIONS</button>
+        <button onclick="filterZone('02-ARMS')" id="btn-02-ARMS">ARMS</button>
+        <button onclick="filterZone('03-MYTHOLOGICAL')" id="btn-03-MYTHOLOGICAL">MYTH</button>
+        <button onclick="filterZone('04-RESONANCE')" id="btn-04-RESONANCE">RESONANCE</button>
+        <button onclick="filterZone('05-SANCTUM')" id="btn-05-SANCTUM">SANCTUM</button>
+        <button onclick="filterZone('06-EX-VITALS')" id="btn-06-EX-VITALS">EX-VITALS</button>
+    </div>
+    <svg id="graph"></svg>
+    <div id="tooltip"></div>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="js/graph.js"></script>
+</body>
+</html>

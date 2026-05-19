@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chamber — Still Whirl</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #0a0a0f; color: #e0e0e0; font-family: 'Courier New', monospace; }
+        #header { padding: 15px 20px; border-bottom: 1px solid #222; }
+        #header a { color: #ff6b35; text-decoration: none; font-size: 12px; }
+        #header h1 { font-size: 18px; margin-top: 8px; color: #e0e0e0; }
+        #meta { font-size: 11px; color: #666; margin-top: 6px; }
+        #content { padding: 20px; max-width: 750px; }
+        #content h1 { font-size: 20px; color: #ff6b35; margin: 20px 0 10px; }
+        #content h2 { font-size: 16px; color: #4ecdc4; margin: 15px 0 8px; }
+        #content h3 { font-size: 13px; color: #ffeaa7; margin: 12px 0 6px; }
+        #content p { margin: 8px 0; line-height: 1.7; font-size: 13px; }
+        #content code { background: #1a1a2e; padding: 1px 5px; border-radius: 3px; font-size: 12px; }
+        #content pre { background: #1a1a2e; padding: 12px; overflow-x: auto; border-radius: 4px; margin: 10px 0; font-size: 11px; }
+        #content ul, #content ol { margin: 8px 0 8px 20px; font-size: 13px; }
+        #content li { margin: 4px 0; }
+        #content strong { color: #ff6b35; }
+        #content hr { border: none; border-top: 1px solid #333; margin: 15px 0; }
+        #content table { border-collapse: collapse; margin: 10px 0; font-size: 11px; }
+        #content th, #content td { border: 1px solid #333; padding: 6px 10px; text-align: left; }
+        #content th { background: #1a1a2e; color: #ff6b35; }
+        #xrefs { padding: 15px 20px; border-top: 1px solid #222; background: #08080c; }
+        #xrefs h3 { color: #ff6b35; font-size: 12px; margin-bottom: 8px; }
+        #xrefs ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
+        #xrefs li a { color: #4ecdc4; text-decoration: none; font-size: 11px; background: #1a1a2e; padding: 3px 8px; border-radius: 3px; }
+        #xrefs li a:hover { background: #2a2a4e; }
+    </style>
+</head>
+<body>
+    <div id="header">
+        <a href="index.html">← Back to Map</a>
+        <h1 id="title">Loading...</h1>
+        <div id="meta"></div>
+    </div>
+    <div id="content">Loading chamber content...</div>
+    <div id="xrefs">
+        <h3>Cross-References</h3>
+        <ul id="xref-list"></ul>
+    </div>
+    <script src="js/chamber.js"></script>
+</body>
+</html>
